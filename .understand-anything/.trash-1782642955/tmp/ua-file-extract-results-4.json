@@ -1,0 +1,1429 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 14,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/main/java/com/hmdp/utils/RegexPatterns.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 22,
+      "classes": [
+        {
+          "name": "RegexPatterns",
+          "startLine": 6,
+          "endLine": 24,
+          "methods": [],
+          "properties": [
+            "PHONE_REGEX",
+            "EMAIL_REGEX",
+            "PASSWORD_REGEX",
+            "VERIFY_CODE_REGEX"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "PHONE_REGEX",
+          "line": 10,
+          "isDefault": false
+        },
+        {
+          "name": "EMAIL_REGEX",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "PASSWORD_REGEX",
+          "line": 18,
+          "isDefault": false
+        },
+        {
+          "name": "VERIFY_CODE_REGEX",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "RegexPatterns",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/RegexUtils.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 38,
+      "functions": [
+        {
+          "name": "isPhoneInvalid",
+          "startLine": 14,
+          "endLine": 16,
+          "params": [
+            "phone"
+          ]
+        },
+        {
+          "name": "isEmailInvalid",
+          "startLine": 22,
+          "endLine": 24,
+          "params": [
+            "email"
+          ]
+        },
+        {
+          "name": "isCodeInvalid",
+          "startLine": 31,
+          "endLine": 33,
+          "params": [
+            "code"
+          ]
+        },
+        {
+          "name": "mismatch",
+          "startLine": 36,
+          "endLine": 41,
+          "params": [
+            "str",
+            "regex"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RegexUtils",
+          "startLine": 8,
+          "endLine": 42,
+          "methods": [
+            "isPhoneInvalid",
+            "isEmailInvalid",
+            "isCodeInvalid",
+            "mismatch"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "isPhoneInvalid",
+          "line": 14,
+          "isDefault": false
+        },
+        {
+          "name": "isEmailInvalid",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "isCodeInvalid",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "RegexUtils",
+          "line": 8,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "isPhoneInvalid",
+          "callee": "mismatch",
+          "lineNumber": 15
+        },
+        {
+          "caller": "isEmailInvalid",
+          "callee": "mismatch",
+          "lineNumber": 23
+        },
+        {
+          "caller": "isCodeInvalid",
+          "callee": "mismatch",
+          "lineNumber": 32
+        },
+        {
+          "caller": "mismatch",
+          "callee": "StrUtil.isBlank",
+          "lineNumber": 37
+        },
+        {
+          "caller": "mismatch",
+          "callee": "str.matches",
+          "lineNumber": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/SimpleRedisLock.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 57,
+      "functions": [
+        {
+          "name": "SimpleRedisLock",
+          "startLine": 30,
+          "endLine": 33,
+          "params": [
+            "name",
+            "stringRedisTemplate"
+          ]
+        },
+        {
+          "name": "tryLock",
+          "startLine": 35,
+          "endLine": 43,
+          "params": [
+            "timeoutSec"
+          ]
+        },
+        {
+          "name": "delLock",
+          "startLine": 45,
+          "endLine": 53,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleRedisLock",
+          "startLine": 12,
+          "endLine": 66,
+          "methods": [
+            "SimpleRedisLock",
+            "tryLock",
+            "delLock"
+          ],
+          "properties": [
+            "name",
+            "stringRedisTemplate",
+            "KEY_PREFIX",
+            "ID_PREFIX",
+            "UNLOCK_SCRIPT"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SimpleRedisLock",
+          "line": 30,
+          "isDefault": false
+        },
+        {
+          "name": "tryLock",
+          "line": 35,
+          "isDefault": false
+        },
+        {
+          "name": "delLock",
+          "line": 45,
+          "isDefault": false
+        },
+        {
+          "name": "SimpleRedisLock",
+          "line": 12,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "tryLock",
+          "callee": "Thread.currentThread().getId",
+          "lineNumber": 38
+        },
+        {
+          "caller": "tryLock",
+          "callee": "Thread.currentThread",
+          "lineNumber": 38
+        },
+        {
+          "caller": "tryLock",
+          "callee": "stringRedisTemplate.opsForValue().setIfAbsent",
+          "lineNumber": 40
+        },
+        {
+          "caller": "tryLock",
+          "callee": "stringRedisTemplate.opsForValue",
+          "lineNumber": 40
+        },
+        {
+          "caller": "tryLock",
+          "callee": "Boolean.TRUE.equals",
+          "lineNumber": 42
+        },
+        {
+          "caller": "delLock",
+          "callee": "stringRedisTemplate.execute",
+          "lineNumber": 48
+        },
+        {
+          "caller": "delLock",
+          "callee": "Collections.singletonList",
+          "lineNumber": 50
+        },
+        {
+          "caller": "delLock",
+          "callee": "Thread.currentThread().getId",
+          "lineNumber": 51
+        },
+        {
+          "caller": "delLock",
+          "callee": "Thread.currentThread",
+          "lineNumber": 51
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/SystemConstants.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 8,
+      "nonEmptyLines": 7,
+      "classes": [
+        {
+          "name": "SystemConstants",
+          "startLine": 3,
+          "endLine": 8,
+          "methods": [],
+          "properties": [
+            "IMAGE_UPLOAD_DIR",
+            "USER_NICK_NAME_PREFIX",
+            "DEFAULT_PAGE_SIZE",
+            "MAX_PAGE_SIZE"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "IMAGE_UPLOAD_DIR",
+          "line": 4,
+          "isDefault": false
+        },
+        {
+          "name": "USER_NICK_NAME_PREFIX",
+          "line": 5,
+          "isDefault": false
+        },
+        {
+          "name": "DEFAULT_PAGE_SIZE",
+          "line": 6,
+          "isDefault": false
+        },
+        {
+          "name": "MAX_PAGE_SIZE",
+          "line": 7,
+          "isDefault": false
+        },
+        {
+          "name": "SystemConstants",
+          "line": 3,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 5,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/UserHolder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 15,
+      "functions": [
+        {
+          "name": "saveUser",
+          "startLine": 9,
+          "endLine": 11,
+          "params": [
+            "user"
+          ]
+        },
+        {
+          "name": "getUser",
+          "startLine": 13,
+          "endLine": 15,
+          "params": []
+        },
+        {
+          "name": "removeUser",
+          "startLine": 17,
+          "endLine": 19,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "UserHolder",
+          "startLine": 6,
+          "endLine": 20,
+          "methods": [
+            "saveUser",
+            "getUser",
+            "removeUser"
+          ],
+          "properties": [
+            "tl"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "saveUser",
+          "line": 9,
+          "isDefault": false
+        },
+        {
+          "name": "getUser",
+          "line": 13,
+          "isDefault": false
+        },
+        {
+          "name": "removeUser",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "UserHolder",
+          "line": 6,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "saveUser",
+          "callee": "tl.set",
+          "lineNumber": 10
+        },
+        {
+          "caller": "getUser",
+          "callee": "tl.get",
+          "lineNumber": 14
+        },
+        {
+          "caller": "removeUser",
+          "callee": "tl.remove",
+          "lineNumber": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/resources/application.yaml",
+      "language": "yaml",
+      "fileCategory": "config",
+      "totalLines": 32,
+      "nonEmptyLines": 31,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 0
+      }
+    },
+    {
+      "path": "src/main/resources/db/hmdp.sql",
+      "language": "sql",
+      "fileCategory": "data",
+      "totalLines": 1284,
+      "nonEmptyLines": 1257,
+      "definitions": [
+        {
+          "name": "tb_blog",
+          "kind": "table",
+          "fields": [
+            "id",
+            "shop_id",
+            "user_id",
+            "title",
+            "images",
+            "content",
+            "liked",
+            "comments",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 24,
+          "endLine": 41
+        },
+        {
+          "name": "tb_blog_comments",
+          "kind": "table",
+          "fields": [
+            "id",
+            "user_id",
+            "blog_id",
+            "parent_id",
+            "answer_id",
+            "content",
+            "liked",
+            "status",
+            "create_time",
+            "update_time",
+            "user_id",
+            "follow_user_id",
+            "create_time",
+            "stock",
+            "create_time",
+            "begin_time",
+            "end_time",
+            "update_time",
+            "name",
+            "type_id",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avg_price",
+            "sold",
+            "comments",
+            "score",
+            "open_hours",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 50,
+          "endLine": 129
+        },
+        {
+          "name": "tb_follow",
+          "kind": "table",
+          "fields": [
+            "id",
+            "user_id",
+            "follow_user_id",
+            "create_time",
+            "stock",
+            "create_time",
+            "begin_time",
+            "end_time",
+            "update_time",
+            "name",
+            "type_id",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avg_price",
+            "sold",
+            "comments",
+            "score",
+            "open_hours",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 72,
+          "endLine": 129
+        },
+        {
+          "name": "tb_seckill_voucher",
+          "kind": "table",
+          "fields": [
+            "voucher_id",
+            "stock",
+            "create_time",
+            "begin_time",
+            "end_time",
+            "update_time",
+            "name",
+            "type_id",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avg_price",
+            "sold",
+            "comments",
+            "score",
+            "open_hours",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 88,
+          "endLine": 129
+        },
+        {
+          "name": "tb_shop",
+          "kind": "table",
+          "fields": [
+            "id",
+            "name",
+            "type_id",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avg_price",
+            "sold",
+            "comments",
+            "score",
+            "open_hours",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 106,
+          "endLine": 129
+        },
+        {
+          "name": "tb_shop_type",
+          "kind": "table",
+          "fields": [
+            "id",
+            "name",
+            "icon",
+            "sort",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 148,
+          "endLine": 161
+        },
+        {
+          "name": "tb_sign",
+          "kind": "table",
+          "fields": [
+            "id",
+            "user_id",
+            "year",
+            "month",
+            "date",
+            "is_backup",
+            "phone",
+            "password",
+            "nick_name",
+            "icon",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 176,
+          "endLine": 209
+        },
+        {
+          "name": "tb_user",
+          "kind": "table",
+          "fields": [
+            "id",
+            "phone",
+            "password",
+            "nick_name",
+            "icon",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 194,
+          "endLine": 209
+        },
+        {
+          "name": "tb_user_info",
+          "kind": "table",
+          "fields": [
+            "user_id",
+            "city",
+            "introduce",
+            "fans",
+            "followee",
+            "gender",
+            "birthday",
+            "credits",
+            "level",
+            "create_time",
+            "update_time",
+            "shop_id",
+            "title",
+            "sub_title",
+            "rules",
+            "pay_value",
+            "actual_value",
+            "type",
+            "status",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 1219,
+          "endLine": 1260
+        },
+        {
+          "name": "tb_voucher",
+          "kind": "table",
+          "fields": [
+            "id",
+            "shop_id",
+            "title",
+            "sub_title",
+            "rules",
+            "pay_value",
+            "actual_value",
+            "type",
+            "status",
+            "create_time",
+            "update_time"
+          ],
+          "startLine": 1242,
+          "endLine": 1260
+        },
+        {
+          "name": "tb_voucher_order",
+          "kind": "table",
+          "fields": [],
+          "startLine": 1266,
+          "endLine": 1271
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "definitionCount": 11
+      }
+    },
+    {
+      "path": "src/main/resources/mapper/VoucherMapper.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 13,
+      "nonEmptyLines": 12,
+      "metrics": {}
+    },
+    {
+      "path": "src/main/resources/seckill.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 34,
+      "metrics": {}
+    },
+    {
+      "path": "src/main/resources/unLock.lua",
+      "language": "lua",
+      "fileCategory": "code",
+      "totalLines": 6,
+      "nonEmptyLines": 6,
+      "metrics": {}
+    },
+    {
+      "path": "src/test/java/com/hmdp/HmDianPingApplicationTests.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 79,
+      "functions": [
+        {
+          "name": "testSaveShop",
+          "startLine": 39,
+          "endLine": 44,
+          "params": []
+        },
+        {
+          "name": "testIdWorker",
+          "startLine": 46,
+          "endLine": 64,
+          "params": []
+        },
+        {
+          "name": "loadShopDate",
+          "startLine": 66,
+          "endLine": 91,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "HmDianPingApplicationTests",
+          "startLine": 24,
+          "endLine": 93,
+          "methods": [
+            "testSaveShop",
+            "testIdWorker",
+            "loadShopDate"
+          ],
+          "properties": [
+            "shopService",
+            "redisIdWorker",
+            "client",
+            "stringRedisTemplate",
+            "es"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "testSaveShop",
+          "callee": "shopService.getById",
+          "lineNumber": 41
+        },
+        {
+          "caller": "testSaveShop",
+          "callee": "client.setWithLogicalExpire",
+          "lineNumber": 42
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "new CountDownLatch",
+          "lineNumber": 48
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "redisIdWorker.nextId",
+          "lineNumber": 51
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "System.out.println",
+          "lineNumber": 52
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "latch.countDown",
+          "lineNumber": 54
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 56
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "es.submit",
+          "lineNumber": 58
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "latch.await",
+          "lineNumber": 60
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "System.currentTimeMillis",
+          "lineNumber": 62
+        },
+        {
+          "caller": "testIdWorker",
+          "callee": "System.out.println",
+          "lineNumber": 63
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "shopService.list",
+          "lineNumber": 69
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "list.stream().collect",
+          "lineNumber": 72
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "list.stream",
+          "lineNumber": 72
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "Collectors.groupingBy",
+          "lineNumber": 72
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "map.entrySet",
+          "lineNumber": 74
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "entry.getKey",
+          "lineNumber": 76
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "entry.getValue",
+          "lineNumber": 78
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "new ArrayList<>",
+          "lineNumber": 81
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "locations.add",
+          "lineNumber": 83
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "new RedisGeoCommands.GeoLocation<>",
+          "lineNumber": 83
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "shop.getId().toString",
+          "lineNumber": 84
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "shop.getId",
+          "lineNumber": 84
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "new Point",
+          "lineNumber": 85
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "shop.getX",
+          "lineNumber": 85
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "shop.getY",
+          "lineNumber": 85
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "stringRedisTemplate.opsForGeo().add",
+          "lineNumber": 89
+        },
+        {
+          "caller": "loadShopDate",
+          "callee": "stringRedisTemplate.opsForGeo",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/test/java/com/hmdp/ShopCacheTest.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 43,
+      "nonEmptyLines": 33,
+      "functions": [
+        {
+          "name": "testCacheAllShops",
+          "startLine": 27,
+          "endLine": 42,
+          "params": []
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopCacheTest",
+          "startLine": 15,
+          "endLine": 43,
+          "methods": [
+            "testCacheAllShops"
+          ],
+          "properties": [
+            "shopService",
+            "stringRedisTemplate",
+            "cacheClient"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "testCacheAllShops",
+          "line": 27,
+          "isDefault": false
+        },
+        {
+          "name": "ShopCacheTest",
+          "line": 15,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "testCacheAllShops",
+          "callee": "shopService.list",
+          "lineNumber": 30
+        },
+        {
+          "caller": "testCacheAllShops",
+          "callee": "shop.getId",
+          "lineNumber": 35
+        },
+        {
+          "caller": "testCacheAllShops",
+          "callee": "cacheClient.setWithLogicalExpire",
+          "lineNumber": 38
+        },
+        {
+          "caller": "testCacheAllShops",
+          "callee": "System.out.println",
+          "lineNumber": 41
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/test/java/com/hmdp/tokens.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 1,
+      "nonEmptyLines": 0,
+      "metrics": {}
+    },
+    {
+      "path": "src/test/java/com/hmdp/VoucherOrderControllerTest.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 110,
+      "nonEmptyLines": 100,
+      "functions": [
+        {
+          "name": "login",
+          "startLine": 48,
+          "endLine": 93,
+          "params": []
+        },
+        {
+          "name": "writeToTxt",
+          "startLine": 95,
+          "endLine": 109,
+          "params": [
+            "list",
+            "suffixPath"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherOrderControllerTest",
+          "startLine": 33,
+          "endLine": 110,
+          "methods": [
+            "login",
+            "writeToTxt"
+          ],
+          "properties": [
+            "mockMvc",
+            "userService",
+            "mapper"
+          ]
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery()\r\n                 .select(User::getPhone)\r\n                .last(\"limit 1000\")\r\n                .list().stream().map(User::getPhone).collect",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery()\r\n                 .select(User::getPhone)\r\n                .last(\"limit 1000\")\r\n                .list().stream().map",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery()\r\n                 .select(User::getPhone)\r\n                .last(\"limit 1000\")\r\n                .list().stream",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery()\r\n                 .select(User::getPhone)\r\n                .last(\"limit 1000\").list",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery()\r\n                 .select(User::getPhone).last",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery().select",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "userService.lambdaQuery",
+          "lineNumber": 52
+        },
+        {
+          "caller": "login",
+          "callee": "Collectors.toList",
+          "lineNumber": 55
+        },
+        {
+          "caller": "login",
+          "callee": "ThreadUtil.newExecutor",
+          "lineNumber": 56
+        },
+        {
+          "caller": "login",
+          "callee": "phoneList.size",
+          "lineNumber": 56
+        },
+        {
+          "caller": "login",
+          "callee": "new CopyOnWriteArrayList<>",
+          "lineNumber": 57
+        },
+        {
+          "caller": "login",
+          "callee": "new CountDownLatch",
+          "lineNumber": 58
+        },
+        {
+          "caller": "login",
+          "callee": "phoneList.size",
+          "lineNumber": 58
+        },
+        {
+          "caller": "login",
+          "callee": "phoneList.forEach",
+          "lineNumber": 59
+        },
+        {
+          "caller": "login",
+          "callee": "executorService.execute",
+          "lineNumber": 60
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/code\")\r\n                                    .queryParam(\"phone\", phone))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk())\r\n                            .andReturn().getResponse().getContentAsString",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/code\")\r\n                                    .queryParam(\"phone\", phone))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk())\r\n                            .andReturn().getResponse",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/code\")\r\n                                    .queryParam(\"phone\", phone))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk()).andReturn",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/code\")\r\n                                    .queryParam(\"phone\", phone)).andExpect",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcRequestBuilders\r\n                                    .post(\"/user/code\").queryParam",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcRequestBuilders.post",
+          "lineNumber": 63
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcResultMatchers.status().isOk",
+          "lineNumber": 66
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcResultMatchers.status",
+          "lineNumber": 66
+        },
+        {
+          "caller": "login",
+          "callee": "mapper.readerFor(Result.class).readValue",
+          "lineNumber": 68
+        },
+        {
+          "caller": "login",
+          "callee": "mapper.readerFor",
+          "lineNumber": 68
+        },
+        {
+          "caller": "login",
+          "callee": "Assert.isTrue",
+          "lineNumber": 69
+        },
+        {
+          "caller": "login",
+          "callee": "result.getSuccess",
+          "lineNumber": 69
+        },
+        {
+          "caller": "login",
+          "callee": "String.format",
+          "lineNumber": 69
+        },
+        {
+          "caller": "login",
+          "callee": "result.getData().toString",
+          "lineNumber": 70
+        },
+        {
+          "caller": "login",
+          "callee": "result.getData",
+          "lineNumber": 70
+        },
+        {
+          "caller": "login",
+          "callee": "LoginFormDTO.builder().code(code).phone(phone).build",
+          "lineNumber": 71
+        },
+        {
+          "caller": "login",
+          "callee": "LoginFormDTO.builder().code(code).phone",
+          "lineNumber": 71
+        },
+        {
+          "caller": "login",
+          "callee": "LoginFormDTO.builder().code",
+          "lineNumber": 71
+        },
+        {
+          "caller": "login",
+          "callee": "LoginFormDTO.builder",
+          "lineNumber": 71
+        },
+        {
+          "caller": "login",
+          "callee": "mapper.writeValueAsString",
+          "lineNumber": 72
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content(json).contentType(MediaType.APPLICATION_JSON))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk())\r\n                            .andReturn().getResponse().getContentAsString",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content(json).contentType(MediaType.APPLICATION_JSON))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk())\r\n                            .andReturn().getResponse",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content(json).contentType(MediaType.APPLICATION_JSON))\r\n                            .andExpect(MockMvcResultMatchers.status().isOk()).andReturn",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform(MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content(json).contentType(MediaType.APPLICATION_JSON)).andExpect",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "mockMvc.perform",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content(json).contentType",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcRequestBuilders\r\n                                    .post(\"/user/login\").content",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcRequestBuilders.post",
+          "lineNumber": 74
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcResultMatchers.status().isOk",
+          "lineNumber": 76
+        },
+        {
+          "caller": "login",
+          "callee": "MockMvcResultMatchers.status",
+          "lineNumber": 76
+        },
+        {
+          "caller": "login",
+          "callee": "mapper.readerFor(Result.class).readValue",
+          "lineNumber": 78
+        },
+        {
+          "caller": "login",
+          "callee": "mapper.readerFor",
+          "lineNumber": 78
+        },
+        {
+          "caller": "login",
+          "callee": "Assert.isTrue",
+          "lineNumber": 79
+        },
+        {
+          "caller": "login",
+          "callee": "result.getSuccess",
+          "lineNumber": 79
+        },
+        {
+          "caller": "login",
+          "callee": "String.format",
+          "lineNumber": 79
+        },
+        {
+          "caller": "login",
+          "callee": "result.getData().toString",
+          "lineNumber": 80
+        },
+        {
+          "caller": "login",
+          "callee": "result.getData",
+          "lineNumber": 80
+        },
+        {
+          "caller": "login",
+          "callee": "tokenList.add",
+          "lineNumber": 81
+        },
+        {
+          "caller": "login",
+          "callee": "countDownLatch.countDown",
+          "lineNumber": 82
+        },
+        {
+          "caller": "login",
+          "callee": "e.printStackTrace",
+          "lineNumber": 84
+        },
+        {
+          "caller": "login",
+          "callee": "countDownLatch.await",
+          "lineNumber": 88
+        },
+        {
+          "caller": "login",
+          "callee": "executorService.shutdown",
+          "lineNumber": 89
+        },
+        {
+          "caller": "login",
+          "callee": "Assert.isTrue",
+          "lineNumber": 90
+        },
+        {
+          "caller": "login",
+          "callee": "tokenList.size",
+          "lineNumber": 90
+        },
+        {
+          "caller": "login",
+          "callee": "phoneList.size",
+          "lineNumber": 90
+        },
+        {
+          "caller": "login",
+          "callee": "writeToTxt",
+          "lineNumber": 91
+        },
+        {
+          "caller": "login",
+          "callee": "System.out.println",
+          "lineNumber": 92
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "new File",
+          "lineNumber": 97
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "System.getProperty",
+          "lineNumber": 97
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "file.exists",
+          "lineNumber": 98
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "file.createNewFile",
+          "lineNumber": 99
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "new BufferedWriter",
+          "lineNumber": 102
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "new OutputStreamWriter",
+          "lineNumber": 102
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "new FileOutputStream",
+          "lineNumber": 102
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "bw.write",
+          "lineNumber": 104
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "bw.newLine",
+          "lineNumber": 105
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "bw.close",
+          "lineNumber": 107
+        },
+        {
+          "caller": "writeToTxt",
+          "callee": "System.out.println",
+          "lineNumber": 108
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    }
+  ]
+}

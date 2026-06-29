@@ -1,0 +1,1481 @@
+{
+  "nodes": [
+    {
+      "id": "file:src/main/java/com/hmdp/service/IBlogService.java",
+      "type": "file",
+      "name": "IBlogService.java",
+      "filePath": "src/main/java/com/hmdp/service/IBlogService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IBlogService.java:IBlogService",
+      "type": "class",
+      "name": "IBlogService",
+      "filePath": "src/main/java/com/hmdp/service/IBlogService.java",
+      "lineRange": [
+        15,
+        28
+      ],
+      "summary": "Entity class IBlogService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IFollowService.java",
+      "type": "file",
+      "name": "IFollowService.java",
+      "filePath": "src/main/java/com/hmdp/service/IFollowService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IFollowService.java:IFollowService",
+      "type": "class",
+      "name": "IFollowService",
+      "filePath": "src/main/java/com/hmdp/service/IFollowService.java",
+      "lineRange": [
+        15,
+        22
+      ],
+      "summary": "Entity class IFollowService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java",
+      "type": "file",
+      "name": "BlogCommentsServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "type": "file",
+      "name": "BlogServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java",
+        "large-file"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:BlogServiceImpl",
+      "type": "class",
+      "name": "BlogServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        45,
+        231
+      ],
+      "summary": "Entity class BlogServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryHotBlog",
+      "type": "function",
+      "name": "queryHotBlog",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        56,
+        70
+      ],
+      "summary": "Method queryHotBlog, 14 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:updateLike",
+      "type": "function",
+      "name": "updateLike",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        72,
+        97
+      ],
+      "summary": "Method updateLike, 25 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryBlogLikes",
+      "type": "function",
+      "name": "queryBlogLikes",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        99,
+        121
+      ],
+      "summary": "Method queryBlogLikes, 22 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:saveBlog",
+      "type": "function",
+      "name": "saveBlog",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        123,
+        145
+      ],
+      "summary": "Method saveBlog, 22 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:quertBlogOfFollow",
+      "type": "function",
+      "name": "quertBlogOfFollow",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        147,
+        193
+      ],
+      "summary": "Method quertBlogOfFollow, 46 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryBlogById",
+      "type": "function",
+      "name": "queryBlogById",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        195,
+        207
+      ],
+      "summary": "Method queryBlogById, 12 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:isBlogLiked",
+      "type": "function",
+      "name": "isBlogLiked",
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "lineRange": [
+        209,
+        222
+      ],
+      "summary": "Method isBlogLiked, 13 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "type": "file",
+      "name": "FollowServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:FollowServiceImpl",
+      "type": "class",
+      "name": "FollowServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "lineRange": [
+        31,
+        100
+      ],
+      "summary": "Entity class FollowServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:follow",
+      "type": "function",
+      "name": "follow",
+      "filePath": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "lineRange": [
+        39,
+        66
+      ],
+      "summary": "Method follow, 27 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:followCommons",
+      "type": "function",
+      "name": "followCommons",
+      "filePath": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "lineRange": [
+        77,
+        99
+      ],
+      "summary": "Method followCommons, 22 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java",
+      "type": "file",
+      "name": "SeckillVoucherServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "type": "file",
+      "name": "ShopServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java",
+        "large-file"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Implements cache-through pattern with Caffeine + Redis"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:ShopServiceImpl",
+      "type": "class",
+      "name": "ShopServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "lineRange": [
+        48,
+        299
+      ],
+      "summary": "Entity class ShopServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:queryById",
+      "type": "function",
+      "name": "queryById",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "lineRange": [
+        56,
+        80
+      ],
+      "summary": "Method queryById, 24 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:saveShop2Redis",
+      "type": "function",
+      "name": "saveShop2Redis",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "lineRange": [
+        220,
+        230
+      ],
+      "summary": "Method saveShop2Redis, 10 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:update",
+      "type": "function",
+      "name": "update",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "lineRange": [
+        232,
+        244
+      ],
+      "summary": "Method update, 12 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:queryShopByType",
+      "type": "function",
+      "name": "queryShopByType",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "lineRange": [
+        246,
+        298
+      ],
+      "summary": "Method queryShopByType, 52 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "type": "file",
+      "name": "ShopTypeServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java:ShopTypeServiceImpl",
+      "type": "class",
+      "name": "ShopTypeServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "lineRange": [
+        28,
+        70
+      ],
+      "summary": "Entity class ShopTypeServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java:querySort",
+      "type": "function",
+      "name": "querySort",
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "lineRange": [
+        34,
+        69
+      ],
+      "summary": "Method querySort, 35 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java",
+      "type": "file",
+      "name": "UserInfoServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "type": "file",
+      "name": "UserServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:UserServiceImpl",
+      "type": "class",
+      "name": "UserServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        43,
+        189
+      ],
+      "summary": "Entity class UserServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:sendCode",
+      "type": "function",
+      "name": "sendCode",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        55,
+        72
+      ],
+      "summary": "Method sendCode, 17 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:login",
+      "type": "function",
+      "name": "login",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        81,
+        120
+      ],
+      "summary": "Method login, 39 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:sign",
+      "type": "function",
+      "name": "sign",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        122,
+        136
+      ],
+      "summary": "Method sign, 14 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:signCount",
+      "type": "function",
+      "name": "signCount",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        138,
+        178
+      ],
+      "summary": "Method signCount, 40 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:createUserWithPhone",
+      "type": "function",
+      "name": "createUserWithPhone",
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "lineRange": [
+        180,
+        188
+      ],
+      "summary": "Method createUserWithPhone, 8 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "type": "file",
+      "name": "VoucherOrderServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java",
+        "large-file"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Core seckill logic: Lua + MQ async + distributed lock"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:VoucherOrderServiceImpl",
+      "type": "class",
+      "name": "VoucherOrderServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "lineRange": [
+        49,
+        320
+      ],
+      "summary": "Entity class VoucherOrderServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:handleVoucherOrder",
+      "type": "function",
+      "name": "handleVoucherOrder",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "lineRange": [
+        178,
+        201
+      ],
+      "summary": "Method handleVoucherOrder, 23 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:seckillVoucher",
+      "type": "function",
+      "name": "seckillVoucher",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "lineRange": [
+        203,
+        245
+      ],
+      "summary": "Method seckillVoucher, 42 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:createVoucherOrder",
+      "type": "function",
+      "name": "createVoucherOrder",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "lineRange": [
+        293,
+        319
+      ],
+      "summary": "Method createVoucherOrder, 26 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "type": "file",
+      "name": "VoucherServiceImpl.java",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "summary": "Service implementation containing business logic",
+      "tags": [
+        "service",
+        "business-logic",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java:VoucherServiceImpl",
+      "type": "class",
+      "name": "VoucherServiceImpl",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "lineRange": [
+        28,
+        60
+      ],
+      "summary": "Entity class VoucherServiceImpl, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java:addSeckillVoucher",
+      "type": "function",
+      "name": "addSeckillVoucher",
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "lineRange": [
+        44,
+        59
+      ],
+      "summary": "Method addSeckillVoucher, 15 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/ISeckillVoucherService.java",
+      "type": "file",
+      "name": "ISeckillVoucherService.java",
+      "filePath": "src/main/java/com/hmdp/service/ISeckillVoucherService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IShopService.java",
+      "type": "file",
+      "name": "IShopService.java",
+      "filePath": "src/main/java/com/hmdp/service/IShopService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IShopService.java:IShopService",
+      "type": "class",
+      "name": "IShopService",
+      "filePath": "src/main/java/com/hmdp/service/IShopService.java",
+      "lineRange": [
+        15,
+        21
+      ],
+      "summary": "Entity class IShopService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IShopTypeService.java",
+      "type": "file",
+      "name": "IShopTypeService.java",
+      "filePath": "src/main/java/com/hmdp/service/IShopTypeService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IShopTypeService.java:IShopTypeService",
+      "type": "class",
+      "name": "IShopTypeService",
+      "filePath": "src/main/java/com/hmdp/service/IShopTypeService.java",
+      "lineRange": [
+        17,
+        20
+      ],
+      "summary": "Entity class IShopTypeService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IUserInfoService.java",
+      "type": "file",
+      "name": "IUserInfoService.java",
+      "filePath": "src/main/java/com/hmdp/service/IUserInfoService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IUserService.java",
+      "type": "file",
+      "name": "IUserService.java",
+      "filePath": "src/main/java/com/hmdp/service/IUserService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IUserService.java:IUserService",
+      "type": "class",
+      "name": "IUserService",
+      "filePath": "src/main/java/com/hmdp/service/IUserService.java",
+      "lineRange": [
+        18,
+        27
+      ],
+      "summary": "Entity class IUserService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "type": "file",
+      "name": "IVoucherOrderService.java",
+      "filePath": "src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IVoucherOrderService.java:IVoucherOrderService",
+      "type": "class",
+      "name": "IVoucherOrderService",
+      "filePath": "src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "lineRange": [
+        15,
+        22
+      ],
+      "summary": "Entity class IVoucherOrderService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/service/IVoucherService.java",
+      "type": "file",
+      "name": "IVoucherService.java",
+      "filePath": "src/main/java/com/hmdp/service/IVoucherService.java",
+      "summary": "Service interface defining business logic contract",
+      "tags": [
+        "service-interface",
+        "contract",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/service/IVoucherService.java:IVoucherService",
+      "type": "class",
+      "name": "IVoucherService",
+      "filePath": "src/main/java/com/hmdp/service/IVoucherService.java",
+      "lineRange": [
+        15,
+        20
+      ],
+      "summary": "Entity class IVoucherService, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/CacheClient.java",
+      "type": "file",
+      "name": "CacheClient.java",
+      "filePath": "src/main/java/com/hmdp/utils/CacheClient.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/utils/CacheClient.java:CacheClient",
+      "type": "class",
+      "name": "CacheClient",
+      "filePath": "src/main/java/com/hmdp/utils/CacheClient.java",
+      "lineRange": [
+        18,
+        140
+      ],
+      "summary": "Entity class CacheClient, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/utils/CacheClient.java:queryWithPassThrough",
+      "type": "function",
+      "name": "queryWithPassThrough",
+      "filePath": "src/main/java/com/hmdp/utils/CacheClient.java",
+      "lineRange": [
+        42,
+        70
+      ],
+      "summary": "Method queryWithPassThrough, 28 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/utils/CacheClient.java:queryWithLogicalExpire",
+      "type": "function",
+      "name": "queryWithLogicalExpire",
+      "filePath": "src/main/java/com/hmdp/utils/CacheClient.java",
+      "lineRange": [
+        74,
+        122
+      ],
+      "summary": "Method queryWithLogicalExpire, 48 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/ILock.java",
+      "type": "file",
+      "name": "ILock.java",
+      "filePath": "src/main/java/com/hmdp/utils/ILock.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/utils/ILock.java:ILock",
+      "type": "class",
+      "name": "ILock",
+      "filePath": "src/main/java/com/hmdp/utils/ILock.java",
+      "lineRange": [
+        3,
+        15
+      ],
+      "summary": "Entity class ILock, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "type": "file",
+      "name": "PasswordEncoder.java",
+      "filePath": "src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/utils/PasswordEncoder.java:PasswordEncoder",
+      "type": "class",
+      "name": "PasswordEncoder",
+      "filePath": "src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "lineRange": [
+        9,
+        34
+      ],
+      "summary": "Entity class PasswordEncoder, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/utils/PasswordEncoder.java:matches",
+      "type": "function",
+      "name": "matches",
+      "filePath": "src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "lineRange": [
+        21,
+        33
+      ],
+      "summary": "Method matches, 12 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/RedisConstants.java",
+      "type": "file",
+      "name": "RedisConstants.java",
+      "filePath": "src/main/java/com/hmdp/utils/RedisConstants.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/utils/RedisConstants.java:RedisConstants",
+      "type": "class",
+      "name": "RedisConstants",
+      "filePath": "src/main/java/com/hmdp/utils/RedisConstants.java",
+      "lineRange": [
+        3,
+        25
+      ],
+      "summary": "Entity class RedisConstants, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/RedisData.java",
+      "type": "file",
+      "name": "RedisData.java",
+      "filePath": "src/main/java/com/hmdp/utils/RedisData.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "type": "file",
+      "name": "RedisIdWorker.java",
+      "filePath": "src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "summary": "Utility class with common helper methods",
+      "tags": [
+        "utility",
+        "helper",
+        "java"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:src/main/java/com/hmdp/utils/RedisIdWorker.java:RedisIdWorker",
+      "type": "class",
+      "name": "RedisIdWorker",
+      "filePath": "src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "lineRange": [
+        11,
+        36
+      ],
+      "summary": "Entity class RedisIdWorker, models domain data",
+      "tags": [
+        "class"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:src/main/java/com/hmdp/utils/RedisIdWorker.java:nextId",
+      "type": "function",
+      "name": "nextId",
+      "filePath": "src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "lineRange": [
+        21,
+        34
+      ],
+      "summary": "Method nextId, 13 lines",
+      "tags": [
+        "method"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:src/main/java/com/hmdp/service/IBlogService.java",
+      "target": "class:src/main/java/com/hmdp/service/IBlogService.java:IBlogService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IBlogService.java",
+      "target": "class:src/main/java/com/hmdp/service/IBlogService.java:IBlogService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IFollowService.java",
+      "target": "class:src/main/java/com/hmdp/service/IFollowService.java:IFollowService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IFollowService.java",
+      "target": "class:src/main/java/com/hmdp/service/IFollowService.java:IFollowService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:BlogServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:BlogServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryHotBlog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:updateLike",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryBlogLikes",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:saveBlog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:quertBlogOfFollow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:queryBlogById",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/BlogServiceImpl.java:isBlogLiked",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:FollowServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:FollowServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:follow",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/FollowServiceImpl.java:followCommons",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:ShopServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:ShopServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:queryById",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:saveShop2Redis",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/ShopServiceImpl.java:queryShopByType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java:ShopTypeServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java:ShopTypeServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java:querySort",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:UserServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:UserServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:sendCode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:login",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:sign",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:signCount",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/UserServiceImpl.java:createUserWithPhone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:VoucherOrderServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:VoucherOrderServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:handleVoucherOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:seckillVoucher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java:createVoucherOrder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java:VoucherServiceImpl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "target": "class:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java:VoucherServiceImpl",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "target": "function:src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java:addSeckillVoucher",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IShopService.java",
+      "target": "class:src/main/java/com/hmdp/service/IShopService.java:IShopService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IShopService.java",
+      "target": "class:src/main/java/com/hmdp/service/IShopService.java:IShopService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IShopTypeService.java",
+      "target": "class:src/main/java/com/hmdp/service/IShopTypeService.java:IShopTypeService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IShopTypeService.java",
+      "target": "class:src/main/java/com/hmdp/service/IShopTypeService.java:IShopTypeService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IUserService.java",
+      "target": "class:src/main/java/com/hmdp/service/IUserService.java:IUserService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IUserService.java",
+      "target": "class:src/main/java/com/hmdp/service/IUserService.java:IUserService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "target": "class:src/main/java/com/hmdp/service/IVoucherOrderService.java:IVoucherOrderService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "target": "class:src/main/java/com/hmdp/service/IVoucherOrderService.java:IVoucherOrderService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IVoucherService.java",
+      "target": "class:src/main/java/com/hmdp/service/IVoucherService.java:IVoucherService",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/service/IVoucherService.java",
+      "target": "class:src/main/java/com/hmdp/service/IVoucherService.java:IVoucherService",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/CacheClient.java",
+      "target": "class:src/main/java/com/hmdp/utils/CacheClient.java:CacheClient",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/CacheClient.java",
+      "target": "class:src/main/java/com/hmdp/utils/CacheClient.java:CacheClient",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/CacheClient.java",
+      "target": "function:src/main/java/com/hmdp/utils/CacheClient.java:queryWithPassThrough",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/CacheClient.java",
+      "target": "function:src/main/java/com/hmdp/utils/CacheClient.java:queryWithLogicalExpire",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/ILock.java",
+      "target": "class:src/main/java/com/hmdp/utils/ILock.java:ILock",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/ILock.java",
+      "target": "class:src/main/java/com/hmdp/utils/ILock.java:ILock",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "target": "class:src/main/java/com/hmdp/utils/PasswordEncoder.java:PasswordEncoder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "target": "class:src/main/java/com/hmdp/utils/PasswordEncoder.java:PasswordEncoder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "target": "function:src/main/java/com/hmdp/utils/PasswordEncoder.java:matches",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/RedisConstants.java",
+      "target": "class:src/main/java/com/hmdp/utils/RedisConstants.java:RedisConstants",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/RedisConstants.java",
+      "target": "class:src/main/java/com/hmdp/utils/RedisConstants.java:RedisConstants",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "target": "class:src/main/java/com/hmdp/utils/RedisIdWorker.java:RedisIdWorker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "target": "class:src/main/java/com/hmdp/utils/RedisIdWorker.java:RedisIdWorker",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "target": "function:src/main/java/com/hmdp/utils/RedisIdWorker.java:nextId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1.0
+    }
+  ]
+}

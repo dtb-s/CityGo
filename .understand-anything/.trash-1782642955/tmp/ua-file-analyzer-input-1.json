@@ -1,0 +1,182 @@
+{
+  "projectRoot": "E:/00_STD/CS/CityGo",
+  "batchFiles": [
+    {
+      "path": ".mvn/wrapper/maven-wrapper.properties",
+      "language": "properties",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "sizeLines": 4,
+      "fileCategory": "config"
+    },
+    {
+      "path": "api-test.http",
+      "language": "http",
+      "sizeLines": 78,
+      "fileCategory": "code"
+    },
+    {
+      "path": "mvnw",
+      "language": "unknown",
+      "sizeLines": 13,
+      "fileCategory": "code"
+    },
+    {
+      "path": "pom.xml",
+      "language": "xml",
+      "sizeLines": 116,
+      "fileCategory": "config"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 266,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "src/main/java/com/hmdp/config/MvcConfig.java",
+      "language": "java",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/config/MybatisConfig.java",
+      "language": "java",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/config/QueueConfig.java",
+      "language": "java",
+      "sizeLines": 94,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/config/RedissonConfig.java",
+      "language": "java",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/config/WebExceptionAdvice.java",
+      "language": "java",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/BlogCommentsController.java",
+      "language": "java",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/BlogController.java",
+      "language": "java",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/FollowController.java",
+      "language": "java",
+      "sizeLines": 53,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/ShopController.java",
+      "language": "java",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/ShopTypeController.java",
+      "language": "java",
+      "sizeLines": 35,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/UploadController.java",
+      "language": "java",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/UserController.java",
+      "language": "java",
+      "sizeLines": 120,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/VoucherController.java",
+      "language": "java",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/controller/VoucherOrderController.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/dto/LoginFormDTO.java",
+      "language": "java",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/dto/Result.java",
+      "language": "java",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/dto/ScrollResult.java",
+      "language": "java",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/dto/UserDTO.java",
+      "language": "java",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    ".mvn/wrapper/maven-wrapper.properties": [],
+    ".understand-anything/.understandignore": [],
+    ".understand-anything/config.json": [],
+    "api-test.http": [],
+    "mvnw": [],
+    "pom.xml": [],
+    "README.md": [],
+    "src/main/java/com/hmdp/config/MvcConfig.java": [],
+    "src/main/java/com/hmdp/config/MybatisConfig.java": [],
+    "src/main/java/com/hmdp/config/QueueConfig.java": [],
+    "src/main/java/com/hmdp/config/RedissonConfig.java": [],
+    "src/main/java/com/hmdp/config/WebExceptionAdvice.java": [],
+    "src/main/java/com/hmdp/controller/BlogCommentsController.java": [],
+    "src/main/java/com/hmdp/controller/BlogController.java": [],
+    "src/main/java/com/hmdp/controller/FollowController.java": [],
+    "src/main/java/com/hmdp/controller/ShopController.java": [],
+    "src/main/java/com/hmdp/controller/ShopTypeController.java": [],
+    "src/main/java/com/hmdp/controller/UploadController.java": [],
+    "src/main/java/com/hmdp/controller/UserController.java": [],
+    "src/main/java/com/hmdp/controller/VoucherController.java": [],
+    "src/main/java/com/hmdp/controller/VoucherOrderController.java": [],
+    "src/main/java/com/hmdp/dto/LoginFormDTO.java": [],
+    "src/main/java/com/hmdp/dto/Result.java": [],
+    "src/main/java/com/hmdp/dto/ScrollResult.java": [],
+    "src/main/java/com/hmdp/dto/UserDTO.java": []
+  }
+}

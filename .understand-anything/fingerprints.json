@@ -1,0 +1,6737 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "aa0401bcc30e9042119c3031c0120c5aff9362b6",
+  "generatedAt": "2026-06-28T10:35:48.113Z",
+  "files": {
+    ".mvn/wrapper/maven-wrapper.properties": {
+      "filePath": ".mvn/wrapper/maven-wrapper.properties",
+      "contentHash": "0c2e2cf34815c348f756b1f0f3a9122d06e82b67fc44a9a0c1e0104e90c7b41e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3,
+      "hasStructuralAnalysis": false
+    },
+    ".understand-anything/.understandignore": {
+      "filePath": ".understand-anything/.understandignore",
+      "contentHash": "7fe6ea6da49096bfc40a0d425a8e237f4106714102bdaa3995b15b65c4580882",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 42,
+      "hasStructuralAnalysis": false
+    },
+    ".understand-anything/config.json": {
+      "filePath": ".understand-anything/config.json",
+      "contentHash": "8c3a9d19059e85bec2c97b88b9416907cb3febd8c157599ffd99684a17a954f9",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 5,
+      "hasStructuralAnalysis": true
+    },
+    "api-test.http": {
+      "filePath": "api-test.http",
+      "contentHash": "dfa42cb3da4dc348e410f75819add6adbaa91127424e61494667711085d153dc",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 79,
+      "hasStructuralAnalysis": false
+    },
+    "mvnw": {
+      "filePath": "mvnw",
+      "contentHash": "cff3a758611c529c480abe431a41b99ffd84169411b279204e72fd69d1df5922",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "pom.xml": {
+      "filePath": "pom.xml",
+      "contentHash": "3f697feb84169ff3b80c6c8062fa461d253810546ee5ab0c3d45e26c6bb626b2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 117,
+      "hasStructuralAnalysis": false
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "89cdff976d676ad25f471c331af80f44427536a7bcfaca79c723b74ecba37eb7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 267,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/config/MvcConfig.java": {
+      "filePath": "src/main/java/com/hmdp/config/MvcConfig.java",
+      "contentHash": "a5522c011f367b5e80009d1c278452ecf12a5e99038f5f43790b3a41ad689ce6",
+      "functions": [
+        {
+          "name": "addInterceptors",
+          "params": [
+            "registry"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 17
+        }
+      ],
+      "classes": [
+        {
+          "name": "MvcConfig",
+          "methods": [
+            "addInterceptors"
+          ],
+          "properties": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 22
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.interceptor.LoginInterceptor",
+          "specifiers": [
+            "LoginInterceptor"
+          ]
+        },
+        {
+          "source": "com.hmdp.interceptor.RefreshTokenInterceptor",
+          "specifiers": [
+            "RefreshTokenInterceptor"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Configuration",
+          "specifiers": [
+            "Configuration"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.config.annotation.InterceptorRegistry",
+          "specifiers": [
+            "InterceptorRegistry"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.config.annotation.WebMvcConfigurer",
+          "specifiers": [
+            "WebMvcConfigurer"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "addInterceptors",
+        "MvcConfig"
+      ],
+      "totalLines": 35,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/config/MybatisConfig.java": {
+      "filePath": "src/main/java/com/hmdp/config/MybatisConfig.java",
+      "contentHash": "36948b644b27ce8c0335db6f1de0cce59cf0c91de7ed233f023c6afad659e41f",
+      "functions": [
+        {
+          "name": "mybatisPlusInterceptor",
+          "params": [],
+          "returnType": "MybatisPlusInterceptor",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "MybatisConfig",
+          "methods": [
+            "mybatisPlusInterceptor"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.DbType",
+          "specifiers": [
+            "DbType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.MybatisPlusInterceptor",
+          "specifiers": [
+            "MybatisPlusInterceptor"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.inner.PaginationInnerInterceptor",
+          "specifiers": [
+            "PaginationInnerInterceptor"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Bean",
+          "specifiers": [
+            "Bean"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Configuration",
+          "specifiers": [
+            "Configuration"
+          ]
+        }
+      ],
+      "exports": [
+        "mybatisPlusInterceptor",
+        "MybatisConfig"
+      ],
+      "totalLines": 18,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/config/QueueConfig.java": {
+      "filePath": "src/main/java/com/hmdp/config/QueueConfig.java",
+      "contentHash": "64e66bdd4a108937ac3d05a09d74c8607c6aac585fcf8a0a357beb4e4d7e5584",
+      "functions": [
+        {
+          "name": "xExchange",
+          "params": [],
+          "returnType": "DirectExchange",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "yExchange",
+          "params": [],
+          "returnType": "DirectExchange",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "queueA",
+          "params": [],
+          "returnType": "Queue",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "queueD",
+          "params": [],
+          "returnType": "Queue",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "queueABindingX",
+          "params": [
+            "queueA",
+            "xExchange"
+          ],
+          "returnType": "Binding",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "queueDBindingY",
+          "params": [
+            "queueD",
+            "yExchange"
+          ],
+          "returnType": "Binding",
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "QueueConfig",
+          "methods": [
+            "xExchange",
+            "yExchange",
+            "queueA",
+            "queueD",
+            "queueABindingX",
+            "queueDBindingY"
+          ],
+          "properties": [
+            "X_EXCHANGE",
+            "Y_DEAD_LETTER_EXCHANGE",
+            "QUEUE_A",
+            "DEAD_LETTER_QUEUE_D"
+          ],
+          "exported": true,
+          "lineCount": 86
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.amqp.core",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Qualifier",
+          "specifiers": [
+            "Qualifier"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Bean",
+          "specifiers": [
+            "Bean"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Configuration",
+          "specifiers": [
+            "Configuration"
+          ]
+        },
+        {
+          "source": "java.util.HashMap",
+          "specifiers": [
+            "HashMap"
+          ]
+        }
+      ],
+      "exports": [
+        "X_EXCHANGE",
+        "Y_DEAD_LETTER_EXCHANGE",
+        "QUEUE_A",
+        "DEAD_LETTER_QUEUE_D",
+        "xExchange",
+        "yExchange",
+        "queueA",
+        "queueD",
+        "queueABindingX",
+        "queueDBindingY",
+        "QueueConfig"
+      ],
+      "totalLines": 95,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/config/RedissonConfig.java": {
+      "filePath": "src/main/java/com/hmdp/config/RedissonConfig.java",
+      "contentHash": "4b8f34631c86b4059b05b88567fb4892870c7aa0a975a235194ae278436dc6bd",
+      "functions": [
+        {
+          "name": "redissonClient",
+          "params": [],
+          "returnType": "RedissonClient",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [
+        {
+          "name": "RedissonConfig",
+          "methods": [
+            "redissonClient"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "org.redisson.Redisson",
+          "specifiers": [
+            "Redisson"
+          ]
+        },
+        {
+          "source": "org.redisson.api.RedissonClient",
+          "specifiers": [
+            "RedissonClient"
+          ]
+        },
+        {
+          "source": "org.redisson.config.Config",
+          "specifiers": [
+            "Config"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Bean",
+          "specifiers": [
+            "Bean"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.Configuration",
+          "specifiers": [
+            "Configuration"
+          ]
+        }
+      ],
+      "exports": [
+        "redissonClient",
+        "RedissonConfig"
+      ],
+      "totalLines": 20,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/config/WebExceptionAdvice.java": {
+      "filePath": "src/main/java/com/hmdp/config/WebExceptionAdvice.java",
+      "contentHash": "932d5530f1d3c93285c8285afb4616568e3ed707ec45762f65b8cee02411e19b",
+      "functions": [
+        {
+          "name": "handleRuntimeException",
+          "params": [
+            "e"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "classes": [
+        {
+          "name": "WebExceptionAdvice",
+          "methods": [
+            "handleRuntimeException"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.ExceptionHandler",
+          "specifiers": [
+            "ExceptionHandler"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestControllerAdvice",
+          "specifiers": [
+            "RestControllerAdvice"
+          ]
+        }
+      ],
+      "exports": [
+        "handleRuntimeException",
+        "WebExceptionAdvice"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/BlogCommentsController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/BlogCommentsController.java",
+      "contentHash": "82d2dd5774ec0c861e765955219c265481f009c7babfcb20d792717d8d2e08de",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BlogCommentsController",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 5
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.web.bind.annotation.RequestMapping",
+          "specifiers": [
+            "RequestMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestController",
+          "specifiers": [
+            "RestController"
+          ]
+        }
+      ],
+      "exports": [
+        "BlogCommentsController"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/BlogController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/BlogController.java",
+      "contentHash": "223b703bc9e6aaa7bc4334ba12d7f67b6c5c0058b598c0692f9c9176541c9045",
+      "functions": [
+        {
+          "name": "saveBlog",
+          "params": [
+            "blog"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "likeBlog",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "queryMyBlog",
+          "params": [
+            "current"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "queryHotBlog",
+          "params": [
+            "current"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "queryById",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "queryBlogLikes",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "queryBlogByUserId",
+          "params": [
+            "currrent",
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "queryBlogOfFollow",
+          "params": [
+            "max",
+            "offset"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [
+        {
+          "name": "BlogController",
+          "methods": [
+            "saveBlog",
+            "likeBlog",
+            "queryMyBlog",
+            "queryHotBlog",
+            "queryById",
+            "queryBlogLikes",
+            "queryBlogByUserId",
+            "queryBlogOfFollow"
+          ],
+          "properties": [
+            "blogService",
+            "userService"
+          ],
+          "exported": true,
+          "lineCount": 77
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.pagination.Page",
+          "specifiers": [
+            "Page"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Blog",
+          "specifiers": [
+            "Blog"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IBlogService",
+          "specifiers": [
+            "IBlogService"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserService",
+          "specifiers": [
+            "IUserService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.SystemConstants",
+          "specifiers": [
+            "SystemConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "saveBlog",
+        "likeBlog",
+        "queryMyBlog",
+        "queryHotBlog",
+        "queryById",
+        "queryBlogLikes",
+        "queryBlogByUserId",
+        "queryBlogOfFollow",
+        "BlogController"
+      ],
+      "totalLines": 103,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/FollowController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/FollowController.java",
+      "contentHash": "0c538f66fc4d733f7bd5443d851e4b7667ff77810fb9c4335ebe48e4e245e38c",
+      "functions": [
+        {
+          "name": "follow",
+          "params": [
+            "followUserId",
+            "isFollow"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "follow",
+          "params": [
+            "followUserId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "followCommons",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "FollowController",
+          "methods": [
+            "follow",
+            "follow",
+            "followCommons"
+          ],
+          "properties": [
+            "followService"
+          ],
+          "exported": true,
+          "lineCount": 36
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IFollowService",
+          "specifiers": [
+            "IFollowService"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "follow",
+        "follow",
+        "followCommons",
+        "FollowController"
+      ],
+      "totalLines": 54,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/ShopController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/ShopController.java",
+      "contentHash": "acaab7d7a4802dbf177a1c682d19df01a21cd159b95eb513df620abdc5f23a02",
+      "functions": [
+        {
+          "name": "queryShopById",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "saveShop",
+          "params": [
+            "shop"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "updateShop",
+          "params": [
+            "shop"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "queryShopByType",
+          "params": [
+            "typeId",
+            "current",
+            "x",
+            "y"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "queryShopByName",
+          "params": [
+            "name",
+            "current"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopController",
+          "methods": [
+            "queryShopById",
+            "saveShop",
+            "updateShop",
+            "queryShopByType",
+            "queryShopByName"
+          ],
+          "properties": [
+            "shopService"
+          ],
+          "exported": true,
+          "lineCount": 78
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.pagination.Page",
+          "specifiers": [
+            "Page"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IShopService",
+          "specifiers": [
+            "IShopService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.SystemConstants",
+          "specifiers": [
+            "SystemConstants"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "shopService",
+        "queryShopById",
+        "saveShop",
+        "updateShop",
+        "queryShopByType",
+        "queryShopByName",
+        "ShopController"
+      ],
+      "totalLines": 100,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/ShopTypeController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/ShopTypeController.java",
+      "contentHash": "b053ffabaf6115ba7eae01c4a1b6aefb604884142da8ae812c121f3ea61def05",
+      "functions": [
+        {
+          "name": "queryTypeList",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopTypeController",
+          "methods": [
+            "queryTypeList"
+          ],
+          "properties": [
+            "typeService"
+          ],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.ShopType",
+          "specifiers": [
+            "ShopType"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IShopTypeService",
+          "specifiers": [
+            "IShopTypeService"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.GetMapping",
+          "specifiers": [
+            "GetMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RequestMapping",
+          "specifiers": [
+            "RequestMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestController",
+          "specifiers": [
+            "RestController"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "queryTypeList",
+        "ShopTypeController"
+      ],
+      "totalLines": 36,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/UploadController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/UploadController.java",
+      "contentHash": "f516cb761a631fa0575795c3135d31f0e0b754bc4b59c879001ac17aa78e1da0",
+      "functions": [
+        {
+          "name": "uploadImage",
+          "params": [
+            "image"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 16
+        },
+        {
+          "name": "deleteBlogImg",
+          "params": [
+            "filename"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "createNewFileName",
+          "params": [
+            "originalFilename"
+          ],
+          "returnType": "String",
+          "exported": false,
+          "lineCount": 16
+        }
+      ],
+      "classes": [
+        {
+          "name": "UploadController",
+          "methods": [
+            "uploadImage",
+            "deleteBlogImg",
+            "createNewFileName"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 50
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.io.FileUtil",
+          "specifiers": [
+            "FileUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.SystemConstants",
+          "specifiers": [
+            "SystemConstants"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "org.springframework.web.multipart.MultipartFile",
+          "specifiers": [
+            "MultipartFile"
+          ]
+        },
+        {
+          "source": "java.io.File",
+          "specifiers": [
+            "File"
+          ]
+        },
+        {
+          "source": "java.io.IOException",
+          "specifiers": [
+            "IOException"
+          ]
+        },
+        {
+          "source": "java.util.UUID",
+          "specifiers": [
+            "UUID"
+          ]
+        }
+      ],
+      "exports": [
+        "uploadImage",
+        "deleteBlogImg",
+        "UploadController"
+      ],
+      "totalLines": 65,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/UserController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/UserController.java",
+      "contentHash": "426038429803c5602720a3641a49303f898e9004a591cdfafa3a717ad197d14e",
+      "functions": [
+        {
+          "name": "sendCode",
+          "params": [
+            "phone",
+            "session"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "login",
+          "params": [
+            "loginForm",
+            "session"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "logout",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "me",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "info",
+          "params": [
+            "userId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "queryUserById",
+          "params": [
+            "userId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 10
+        },
+        {
+          "name": "sign",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "signCount",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "UserController",
+          "methods": [
+            "sendCode",
+            "login",
+            "logout",
+            "me",
+            "info",
+            "queryUserById",
+            "sign",
+            "signCount"
+          ],
+          "properties": [
+            "userService",
+            "userInfoService",
+            "redisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 90
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.LoginFormDTO",
+          "specifiers": [
+            "LoginFormDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.UserInfo",
+          "specifiers": [
+            "UserInfo"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserInfoService",
+          "specifiers": [
+            "IUserInfoService"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserService",
+          "specifiers": [
+            "IUserService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "io.reactivex.Single",
+          "specifiers": [
+            "Single"
+          ]
+        },
+        {
+          "source": "lombok.Getter",
+          "specifiers": [
+            "Getter"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpSession",
+          "specifiers": [
+            "HttpSession"
+          ]
+        }
+      ],
+      "exports": [
+        "sendCode",
+        "login",
+        "logout",
+        "me",
+        "info",
+        "queryUserById",
+        "sign",
+        "signCount",
+        "UserController"
+      ],
+      "totalLines": 121,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/VoucherController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/VoucherController.java",
+      "contentHash": "e83c8e01ee78161efd583068689f3a6b1d4768624998874dcc146258e9aec82e",
+      "functions": [
+        {
+          "name": "addVoucher",
+          "params": [
+            "voucher"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "addSeckillVoucher",
+          "params": [
+            "voucher"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 5
+        },
+        {
+          "name": "queryVoucherOfShop",
+          "params": [
+            "shopId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherController",
+          "methods": [
+            "addVoucher",
+            "addSeckillVoucher",
+            "queryVoucherOfShop"
+          ],
+          "properties": [
+            "voucherService"
+          ],
+          "exported": true,
+          "lineCount": 39
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Voucher",
+          "specifiers": [
+            "Voucher"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IVoucherService",
+          "specifiers": [
+            "IVoucherService"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "addVoucher",
+        "addSeckillVoucher",
+        "queryVoucherOfShop",
+        "VoucherController"
+      ],
+      "totalLines": 58,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/controller/VoucherOrderController.java": {
+      "filePath": "src/main/java/com/hmdp/controller/VoucherOrderController.java",
+      "contentHash": "3fc9ee67bcb4793d313ef4e71e583b3b4a70c50bebc7027f4203a2c542684501",
+      "functions": [
+        {
+          "name": "seckillVoucher",
+          "params": [
+            "voucherId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherOrderController",
+          "methods": [
+            "seckillVoucher"
+          ],
+          "properties": [
+            "voucherOrderService"
+          ],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IVoucherOrderService",
+          "specifiers": [
+            "IVoucherOrderService"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.PathVariable",
+          "specifiers": [
+            "PathVariable"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.PostMapping",
+          "specifiers": [
+            "PostMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RequestMapping",
+          "specifiers": [
+            "RequestMapping"
+          ]
+        },
+        {
+          "source": "org.springframework.web.bind.annotation.RestController",
+          "specifiers": [
+            "RestController"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "seckillVoucher",
+        "VoucherOrderController"
+      ],
+      "totalLines": 31,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/dto/LoginFormDTO.java": {
+      "filePath": "src/main/java/com/hmdp/dto/LoginFormDTO.java",
+      "contentHash": "ae9e9e61b4891e0ada77ae02120c1c00c6b0a413e8ef5829a63fa97ca8e60ab4",
+      "functions": [],
+      "classes": [
+        {
+          "name": "LoginFormDTO",
+          "methods": [],
+          "properties": [
+            "phone",
+            "code",
+            "password"
+          ],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.Builder",
+          "specifiers": [
+            "Builder"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        }
+      ],
+      "exports": [
+        "LoginFormDTO"
+      ],
+      "totalLines": 13,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/dto/Result.java": {
+      "filePath": "src/main/java/com/hmdp/dto/Result.java",
+      "contentHash": "f3bc0442679c12072ceeb1c5510c4761fc5dab877d3c07079e1f0cdc5786b0f6",
+      "functions": [
+        {
+          "name": "ok",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "ok",
+          "params": [
+            "data"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "ok",
+          "params": [
+            "data",
+            "total"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "fail",
+          "params": [
+            "errorMsg"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "Result",
+          "methods": [
+            "ok",
+            "ok",
+            "ok",
+            "fail"
+          ],
+          "properties": [
+            "success",
+            "errorMsg",
+            "data",
+            "total"
+          ],
+          "exported": true,
+          "lineCount": 22
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.AllArgsConstructor",
+          "specifiers": [
+            "AllArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.NoArgsConstructor",
+          "specifiers": [
+            "NoArgsConstructor"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "ok",
+        "ok",
+        "ok",
+        "fail",
+        "Result"
+      ],
+      "totalLines": 31,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/dto/ScrollResult.java": {
+      "filePath": "src/main/java/com/hmdp/dto/ScrollResult.java",
+      "contentHash": "849c4f33762799caafeeb5d1a9ac6ea87bc118bb748d54fb8bd699cb57ed3d26",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ScrollResult",
+          "methods": [],
+          "properties": [
+            "list",
+            "minTime",
+            "offset"
+          ],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "ScrollResult"
+      ],
+      "totalLines": 13,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/dto/UserDTO.java": {
+      "filePath": "src/main/java/com/hmdp/dto/UserDTO.java",
+      "contentHash": "cdda10df825c6fdba760d72333c2fab99ca13738ab1ad1612206dee399e87fbb",
+      "functions": [],
+      "classes": [
+        {
+          "name": "UserDTO",
+          "methods": [],
+          "properties": [
+            "id",
+            "nickName",
+            "icon"
+          ],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        }
+      ],
+      "exports": [
+        "UserDTO"
+      ],
+      "totalLines": 11,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/Blog.java": {
+      "filePath": "src/main/java/com/hmdp/entity/Blog.java",
+      "contentHash": "a8ea5df7eb0e23d48799d33ba5e64af1a968e050b3dbd9f728f0941858145c61",
+      "functions": [],
+      "classes": [
+        {
+          "name": "Blog",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "shopId",
+            "userId",
+            "icon",
+            "name",
+            "isLike",
+            "title",
+            "images",
+            "content",
+            "liked",
+            "comments",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 74
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableField",
+          "specifiers": [
+            "TableField"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "Blog"
+      ],
+      "totalLines": 96,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/BlogComments.java": {
+      "filePath": "src/main/java/com/hmdp/entity/BlogComments.java",
+      "contentHash": "af1571b3591b5420226855151221d04a7790c0788215245107328993362e14b3",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BlogComments",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "blogId",
+            "parentId",
+            "answerId",
+            "content",
+            "liked",
+            "status",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 61
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "BlogComments"
+      ],
+      "totalLines": 82,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/Follow.java": {
+      "filePath": "src/main/java/com/hmdp/entity/Follow.java",
+      "contentHash": "3926bbf6d06f83fe089f0ac58cbc3d34300997943c0da60a71fa6aa2e62e4b9d",
+      "functions": [],
+      "classes": [
+        {
+          "name": "Follow",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "followUserId",
+            "createTime"
+          ],
+          "exported": true,
+          "lineCount": 31
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "Follow"
+      ],
+      "totalLines": 52,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/SeckillVoucher.java": {
+      "filePath": "src/main/java/com/hmdp/entity/SeckillVoucher.java",
+      "contentHash": "0dc0d755637d12f52d23f3caca9ccdd1f99c81a5bf66f6251c5d06722d07a414",
+      "functions": [],
+      "classes": [
+        {
+          "name": "SeckillVoucher",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "voucherId",
+            "stock",
+            "createTime",
+            "beginTime",
+            "endTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 41
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "SeckillVoucher"
+      ],
+      "totalLines": 62,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/Shop.java": {
+      "filePath": "src/main/java/com/hmdp/entity/Shop.java",
+      "contentHash": "b72d3fed8ae4def74dd9d62d625bea0017bffac9c1588f413cbd61495c892baf",
+      "functions": [],
+      "classes": [
+        {
+          "name": "Shop",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "name",
+            "typeId",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avgPrice",
+            "sold",
+            "comments",
+            "score",
+            "openHours",
+            "createTime",
+            "updateTime",
+            "distance"
+          ],
+          "exported": true,
+          "lineCount": 88
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableField",
+          "specifiers": [
+            "TableField"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "Shop"
+      ],
+      "totalLines": 110,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/ShopType.java": {
+      "filePath": "src/main/java/com/hmdp/entity/ShopType.java",
+      "contentHash": "32d9e84f4b492e3f36baed58b4469894ad9bcea7dbc8dbcd1252c44b896e9171",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ShopType",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "name",
+            "icon",
+            "sort",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "com.fasterxml.jackson.annotation.JsonIgnore",
+          "specifiers": [
+            "JsonIgnore"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "ShopType"
+      ],
+      "totalLines": 65,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/User.java": {
+      "filePath": "src/main/java/com/hmdp/entity/User.java",
+      "contentHash": "ccbc330e7b3eb9e55a69840ec7e9f40c713f87594ec57f33c242399f9dd90498",
+      "functions": [],
+      "classes": [
+        {
+          "name": "User",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "phone",
+            "password",
+            "nickName",
+            "icon",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 46
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "User"
+      ],
+      "totalLines": 67,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/UserInfo.java": {
+      "filePath": "src/main/java/com/hmdp/entity/UserInfo.java",
+      "contentHash": "d2927cc285ffc0c5f86595b3cf67889a9abb10d0ac32c1ec7e076d740d45b8a2",
+      "functions": [],
+      "classes": [
+        {
+          "name": "UserInfo",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "userId",
+            "city",
+            "introduce",
+            "fans",
+            "followee",
+            "gender",
+            "birthday",
+            "credits",
+            "level",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 66
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "UserInfo"
+      ],
+      "totalLines": 88,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/Voucher.java": {
+      "filePath": "src/main/java/com/hmdp/entity/Voucher.java",
+      "contentHash": "29ffac4928ca724bbcb7d6ec6e45d73fe82d2df98e82d637f81cfea0eea1997e",
+      "functions": [],
+      "classes": [
+        {
+          "name": "Voucher",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "shopId",
+            "title",
+            "subTitle",
+            "rules",
+            "payValue",
+            "actualValue",
+            "type",
+            "status",
+            "stock",
+            "beginTime",
+            "endTime",
+            "createTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 84
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableField",
+          "specifiers": [
+            "TableField"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "Voucher"
+      ],
+      "totalLines": 106,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/entity/VoucherOrder.java": {
+      "filePath": "src/main/java/com/hmdp/entity/VoucherOrder.java",
+      "contentHash": "37acdb9754331110c624bc12517f6cd9ece6cca1eea70a4f480295d6791790a2",
+      "functions": [],
+      "classes": [
+        {
+          "name": "VoucherOrder",
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "voucherId",
+            "payType",
+            "status",
+            "createTime",
+            "payTime",
+            "useTime",
+            "refundTime",
+            "updateTime"
+          ],
+          "exported": true,
+          "lineCount": 61
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.annotation.IdType",
+          "specifiers": [
+            "IdType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableId",
+          "specifiers": [
+            "TableId"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.annotation.TableName",
+          "specifiers": [
+            "TableName"
+          ]
+        },
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "lombok.EqualsAndHashCode",
+          "specifiers": [
+            "EqualsAndHashCode"
+          ]
+        },
+        {
+          "source": "lombok.experimental.Accessors",
+          "specifiers": [
+            "Accessors"
+          ]
+        },
+        {
+          "source": "java.io.Serializable",
+          "specifiers": [
+            "Serializable"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "VoucherOrder"
+      ],
+      "totalLines": 82,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/HmDianPingApplication.java": {
+      "filePath": "src/main/java/com/hmdp/HmDianPingApplication.java",
+      "contentHash": "7f1e3393c172837e40e34f7bce247c5827243e21d98e647221c8c86fd8b1ca25",
+      "functions": [
+        {
+          "name": "main",
+          "params": [
+            "args"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "HmDianPingApplication",
+          "methods": [
+            "main"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 11
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.mybatis.spring.annotation.MapperScan",
+          "specifiers": [
+            "MapperScan"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.rabbit.annotation.EnableRabbit",
+          "specifiers": [
+            "EnableRabbit"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.SpringApplication",
+          "specifiers": [
+            "SpringApplication"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.autoconfigure.EnableAutoConfiguration",
+          "specifiers": [
+            "EnableAutoConfiguration"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.autoconfigure.SpringBootApplication",
+          "specifiers": [
+            "SpringBootApplication"
+          ]
+        },
+        {
+          "source": "org.springframework.context.annotation.EnableAspectJAutoProxy",
+          "specifiers": [
+            "EnableAspectJAutoProxy"
+          ]
+        }
+      ],
+      "exports": [
+        "main",
+        "HmDianPingApplication"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/interceptor/LoginInterceptor.java": {
+      "filePath": "src/main/java/com/hmdp/interceptor/LoginInterceptor.java",
+      "contentHash": "359760add02e5187acf7b867fd7707a4aa00900252e6f03ce28c4508e086fcc0",
+      "functions": [
+        {
+          "name": "preHandle",
+          "params": [
+            "request",
+            "response",
+            "handler"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 12
+        }
+      ],
+      "classes": [
+        {
+          "name": "LoginInterceptor",
+          "methods": [
+            "preHandle"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.HandlerInterceptor",
+          "specifiers": [
+            "HandlerInterceptor"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.ModelAndView",
+          "specifiers": [
+            "ModelAndView"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpServletRequest",
+          "specifiers": [
+            "HttpServletRequest"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpServletResponse",
+          "specifiers": [
+            "HttpServletResponse"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpSession",
+          "specifiers": [
+            "HttpSession"
+          ]
+        },
+        {
+          "source": "java.util.Map",
+          "specifiers": [
+            "Map"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        }
+      ],
+      "exports": [
+        "preHandle",
+        "LoginInterceptor"
+      ],
+      "totalLines": 36,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java": {
+      "filePath": "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java",
+      "contentHash": "bbd53a5745e3c8937ce57b081785b29d255251c1981d8aab79092984f3137f11",
+      "functions": [
+        {
+          "name": "RefreshTokenInterceptor",
+          "params": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "preHandle",
+          "params": [
+            "request",
+            "response",
+            "handler"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "afterCompletion",
+          "params": [
+            "request",
+            "response",
+            "handler",
+            "ex"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [
+        {
+          "name": "RefreshTokenInterceptor",
+          "methods": [
+            "RefreshTokenInterceptor",
+            "preHandle",
+            "afterCompletion"
+          ],
+          "properties": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 38
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.HandlerInterceptor",
+          "specifiers": [
+            "HandlerInterceptor"
+          ]
+        },
+        {
+          "source": "org.springframework.web.servlet.ModelAndView",
+          "specifiers": [
+            "ModelAndView"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpServletRequest",
+          "specifiers": [
+            "HttpServletRequest"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpServletResponse",
+          "specifiers": [
+            "HttpServletResponse"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpSession",
+          "specifiers": [
+            "HttpSession"
+          ]
+        },
+        {
+          "source": "java.util.Map",
+          "specifiers": [
+            "Map"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        }
+      ],
+      "exports": [
+        "RefreshTokenInterceptor",
+        "preHandle",
+        "afterCompletion",
+        "RefreshTokenInterceptor"
+      ],
+      "totalLines": 60,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/listener/SeckillVoucherListener.java": {
+      "filePath": "src/main/java/com/hmdp/listener/SeckillVoucherListener.java",
+      "contentHash": "c91ec68a1f212757e8a88520123be1ac250dc00b3bbe4930f08eeb92866e10b6",
+      "functions": [
+        {
+          "name": "receivedA",
+          "params": [
+            "message",
+            "channel"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "receivedD",
+          "params": [
+            "message"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 15
+        }
+      ],
+      "classes": [
+        {
+          "name": "SeckillVoucherListener",
+          "methods": [
+            "receivedA",
+            "receivedD"
+          ],
+          "properties": [
+            "seckillVoucherService",
+            "voucherOrderService"
+          ],
+          "exported": true,
+          "lineCount": 52
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.json.JSONUtil",
+          "specifiers": [
+            "JSONUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.VoucherOrder",
+          "specifiers": [
+            "VoucherOrder"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.impl.SeckillVoucherServiceImpl",
+          "specifiers": [
+            "SeckillVoucherServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.impl.VoucherOrderServiceImpl",
+          "specifiers": [
+            "VoucherOrderServiceImpl"
+          ]
+        },
+        {
+          "source": "com.rabbitmq.client.Channel",
+          "specifiers": [
+            "Channel"
+          ]
+        },
+        {
+          "source": "lombok.RequiredArgsConstructor",
+          "specifiers": [
+            "RequiredArgsConstructor"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.core.Message",
+          "specifiers": [
+            "Message"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.rabbit.annotation.RabbitListener",
+          "specifiers": [
+            "RabbitListener"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        }
+      ],
+      "exports": [
+        "receivedA",
+        "receivedD",
+        "SeckillVoucherListener"
+      ],
+      "totalLines": 68,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java",
+      "contentHash": "a589d9a2a3b7d10a5c55ffe9faf1a79bb7664a3e49e410ebcefde36224a15286",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BlogCommentsMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.BlogComments",
+          "specifiers": [
+            "BlogComments"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "BlogCommentsMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/BlogMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/BlogMapper.java",
+      "contentHash": "dba6d9c9e33f5b4d1f01e1e9e7de769bafbf1a155375f5a696d80fdd6fbeb5d8",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BlogMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.Blog",
+          "specifiers": [
+            "Blog"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "BlogMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/FollowMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/FollowMapper.java",
+      "contentHash": "5e136a4052a26972feba338a3807427d33289730002097d7a362b07f65bd99a2",
+      "functions": [],
+      "classes": [
+        {
+          "name": "FollowMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.Follow",
+          "specifiers": [
+            "Follow"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "FollowMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java",
+      "contentHash": "5a56e781aa6f3e9a5dd0090bdfacebe660a5ba655b21d6ac9e3f9dc22f85e317",
+      "functions": [],
+      "classes": [
+        {
+          "name": "SeckillVoucherMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.SeckillVoucher",
+          "specifiers": [
+            "SeckillVoucher"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "SeckillVoucherMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/ShopMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/ShopMapper.java",
+      "contentHash": "46822d0e40e18ac89717a34aaa1a94e3d00d9172ab178230ac38b191510d05e1",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ShopMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "ShopMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/ShopTypeMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/ShopTypeMapper.java",
+      "contentHash": "c6411a94062bc08468cc37d2487e6ae1d39a6dd1558a3301cb34eee220414171",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ShopTypeMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.ShopType",
+          "specifiers": [
+            "ShopType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "ShopTypeMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/UserInfoMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/UserInfoMapper.java",
+      "contentHash": "69a2fd26ee982f9728ef993a816925661029b2a8e36a88e950ea45f55c22953c",
+      "functions": [],
+      "classes": [
+        {
+          "name": "UserInfoMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.UserInfo",
+          "specifiers": [
+            "UserInfo"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "UserInfoMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/UserMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/UserMapper.java",
+      "contentHash": "a0db7b64c6082bac4b10deca81583b70a63a4684ea1a24d1cebc8ecdfb3a2217",
+      "functions": [],
+      "classes": [
+        {
+          "name": "UserMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "UserMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/VoucherMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/VoucherMapper.java",
+      "contentHash": "a438d2d83dc7f6f10362f54a04c53e7f9fcb65e6bc884a75634da65ad57036a3",
+      "functions": [],
+      "classes": [
+        {
+          "name": "VoucherMapper",
+          "methods": [
+            "queryVoucherOfShop"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Voucher",
+          "specifiers": [
+            "Voucher"
+          ]
+        },
+        {
+          "source": "org.apache.ibatis.annotations.Param",
+          "specifiers": [
+            "Param"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "VoucherMapper"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java": {
+      "filePath": "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java",
+      "contentHash": "7934f53ffdf49ed0551e7c1772a8b454a151bff3ce00f1317ff8347932a1d0ad",
+      "functions": [],
+      "classes": [
+        {
+          "name": "VoucherOrderMapper",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.VoucherOrder",
+          "specifiers": [
+            "VoucherOrder"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.mapper.BaseMapper",
+          "specifiers": [
+            "BaseMapper"
+          ]
+        }
+      ],
+      "exports": [
+        "VoucherOrderMapper"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IBlogCommentsService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IBlogCommentsService.java",
+      "contentHash": "5c28d463a6f19a9d1e0846f90ceb7a7930fa7af7b3e15a6e3210c71916ce754b",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IBlogCommentsService",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.BlogComments",
+          "specifiers": [
+            "BlogComments"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IBlogCommentsService"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IBlogService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IBlogService.java",
+      "contentHash": "9992310b1570aa0b68625d399757deca91438a80a1f2de9a996ee534fe6281b3",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IBlogService",
+          "methods": [
+            "queryBlogById",
+            "queryHotBlog",
+            "updateLike",
+            "queryBlogLikes",
+            "saveBlog",
+            "quertBlogOfFollow"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Blog",
+          "specifiers": [
+            "Blog"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IBlogService"
+      ],
+      "totalLines": 29,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IFollowService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IFollowService.java",
+      "contentHash": "d28ececa5d4fdb753b3f918f202cafda1000a83dfbed89a538f3bdcf0c4b5c58",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IFollowService",
+          "methods": [
+            "follow",
+            "isFollow",
+            "followCommons"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Follow",
+          "specifiers": [
+            "Follow"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IFollowService"
+      ],
+      "totalLines": 23,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java",
+      "contentHash": "5e7e85451c73af378427cfc090e521fcaed67982fb9acba8ea7daecb0f60d793",
+      "functions": [],
+      "classes": [
+        {
+          "name": "BlogCommentsServiceImpl",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.BlogComments",
+          "specifiers": [
+            "BlogComments"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.BlogCommentsMapper",
+          "specifiers": [
+            "BlogCommentsMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IBlogCommentsService",
+          "specifiers": [
+            "IBlogCommentsService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        }
+      ],
+      "exports": [
+        "BlogCommentsServiceImpl"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+      "contentHash": "ca7ee8e6766fd2b5b0d5ff813b681320f4d981613b0848c08e27cfea729467f4",
+      "functions": [
+        {
+          "name": "queryHotBlog",
+          "params": [
+            "current"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "updateLike",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 26
+        },
+        {
+          "name": "queryBlogLikes",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "saveBlog",
+          "params": [
+            "blog"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 23
+        },
+        {
+          "name": "quertBlogOfFollow",
+          "params": [
+            "max",
+            "offset"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 47
+        },
+        {
+          "name": "queryBlogById",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "isBlogLiked",
+          "params": [
+            "blog"
+          ],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 14
+        },
+        {
+          "name": "queryBlogUser",
+          "params": [
+            "blog"
+          ],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "BlogServiceImpl",
+          "methods": [
+            "queryHotBlog",
+            "updateLike",
+            "queryBlogLikes",
+            "saveBlog",
+            "quertBlogOfFollow",
+            "queryBlogById",
+            "isBlogLiked",
+            "queryBlogUser"
+          ],
+          "properties": [
+            "userService",
+            "followService",
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 187
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.BooleanUtil",
+          "specifiers": [
+            "BooleanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.pagination.Page",
+          "specifiers": [
+            "Page"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.ScrollResult",
+          "specifiers": [
+            "ScrollResult"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Blog",
+          "specifiers": [
+            "Blog"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Follow",
+          "specifiers": [
+            "Follow"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.BlogMapper",
+          "specifiers": [
+            "BlogMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IBlogService",
+          "specifiers": [
+            "IBlogService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IFollowService",
+          "specifiers": [
+            "IFollowService"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserService",
+          "specifiers": [
+            "IUserService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.SystemConstants",
+          "specifiers": [
+            "SystemConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.ZSetOperations",
+          "specifiers": [
+            "ZSetOperations"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.util.ArrayList",
+          "specifiers": [
+            "ArrayList"
+          ]
+        },
+        {
+          "source": "java.util.Collections",
+          "specifiers": [
+            "Collections"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.Set",
+          "specifiers": [
+            "Set"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        },
+        {
+          "source": "java.util.stream.LongStream",
+          "specifiers": [
+            "LongStream"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants.BLOG_LIKED_KEY",
+          "specifiers": [
+            "BLOG_LIKED_KEY"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants.FEED_KEY",
+          "specifiers": [
+            "FEED_KEY"
+          ]
+        }
+      ],
+      "exports": [
+        "queryHotBlog",
+        "updateLike",
+        "queryBlogLikes",
+        "saveBlog",
+        "quertBlogOfFollow",
+        "queryBlogById",
+        "BlogServiceImpl"
+      ],
+      "totalLines": 232,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+      "contentHash": "1744606f6c84bf5a9a73949ca241b63df8c8da5d2a525a29749e699370890720",
+      "functions": [
+        {
+          "name": "follow",
+          "params": [
+            "followUserId",
+            "isFollow"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 28
+        },
+        {
+          "name": "isFollow",
+          "params": [
+            "followUserId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "followCommons",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 23
+        }
+      ],
+      "classes": [
+        {
+          "name": "FollowServiceImpl",
+          "methods": [
+            "follow",
+            "isFollow",
+            "followCommons"
+          ],
+          "properties": [
+            "stringRedisTemplate",
+            "userService"
+          ],
+          "exported": true,
+          "lineCount": 70
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.core.conditions.query.QueryWrapper",
+          "specifiers": [
+            "QueryWrapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Follow",
+          "specifiers": [
+            "Follow"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.FollowMapper",
+          "specifiers": [
+            "FollowMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IFollowService",
+          "specifiers": [
+            "IFollowService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.util.Collections",
+          "specifiers": [
+            "Collections"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.Set",
+          "specifiers": [
+            "Set"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "follow",
+        "isFollow",
+        "followCommons",
+        "FollowServiceImpl"
+      ],
+      "totalLines": 101,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java",
+      "contentHash": "4b0b0700a221e64b34cd3390538e7c37dbf01a17f251ee7b4811c77437e26c92",
+      "functions": [],
+      "classes": [
+        {
+          "name": "SeckillVoucherServiceImpl",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.SeckillVoucher",
+          "specifiers": [
+            "SeckillVoucher"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.SeckillVoucherMapper",
+          "specifiers": [
+            "SeckillVoucherMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.ISeckillVoucherService",
+          "specifiers": [
+            "ISeckillVoucherService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        }
+      ],
+      "exports": [
+        "SeckillVoucherServiceImpl"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+      "contentHash": "e27eb7c9598d6321d1b832532104669bc05864f72049e152edf83956adca65e3",
+      "functions": [
+        {
+          "name": "queryById",
+          "params": [
+            "id"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 25
+        },
+        {
+          "name": "saveShop2Redis",
+          "params": [
+            "id",
+            "expireSeconds"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 11
+        },
+        {
+          "name": "update",
+          "params": [
+            "shop"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 13
+        },
+        {
+          "name": "queryShopByType",
+          "params": [
+            "typeId",
+            "current",
+            "x",
+            "y"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 53
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopServiceImpl",
+          "methods": [
+            "queryById",
+            "saveShop2Redis",
+            "update",
+            "queryShopByType"
+          ],
+          "properties": [
+            "stringRedisTemplate",
+            "clientClient",
+            "CACHE_REBUILD_EXECUTOR"
+          ],
+          "exported": true,
+          "lineCount": 252
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.BooleanUtil",
+          "specifiers": [
+            "BooleanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONObject",
+          "specifiers": [
+            "JSONObject"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONUtil",
+          "specifiers": [
+            "JSONUtil"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.plugins.pagination.Page",
+          "specifiers": [
+            "Page"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.ShopMapper",
+          "specifiers": [
+            "ShopMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IShopService",
+          "specifiers": [
+            "IShopService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.CacheClient",
+          "specifiers": [
+            "CacheClient"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisData",
+          "specifiers": [
+            "RedisData"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.SystemConstants",
+          "specifiers": [
+            "SystemConstants"
+          ]
+        },
+        {
+          "source": "org.springframework.dao.IncorrectResultSizeDataAccessException",
+          "specifiers": [
+            "IncorrectResultSizeDataAccessException"
+          ]
+        },
+        {
+          "source": "org.springframework.data.geo.Distance",
+          "specifiers": [
+            "Distance"
+          ]
+        },
+        {
+          "source": "org.springframework.data.geo.GeoResult",
+          "specifiers": [
+            "GeoResult"
+          ]
+        },
+        {
+          "source": "org.springframework.data.geo.GeoResults",
+          "specifiers": [
+            "GeoResults"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.connection.RedisGeoCommands",
+          "specifiers": [
+            "RedisGeoCommands"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.domain.geo.GeoReference",
+          "specifiers": [
+            "GeoReference"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "org.springframework.transaction.annotation.Transactional",
+          "specifiers": [
+            "Transactional"
+          ]
+        },
+        {
+          "source": "javax.annotation.Generated",
+          "specifiers": [
+            "Generated"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.util",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.Executor",
+          "specifiers": [
+            "Executor"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.ExecutorService",
+          "specifiers": [
+            "ExecutorService"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.Executors",
+          "specifiers": [
+            "Executors"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        },
+        {
+          "source": "java.util.stream.LongStream",
+          "specifiers": [
+            "LongStream"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "*"
+          ]
+        }
+      ],
+      "exports": [
+        "queryById",
+        "saveShop2Redis",
+        "update",
+        "queryShopByType",
+        "ShopServiceImpl"
+      ],
+      "totalLines": 300,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+      "contentHash": "4ca79633cad638abd3c8054d803b023eb2332d926ed6b97bf158a672fcb6f473",
+      "functions": [
+        {
+          "name": "querySort",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 36
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopTypeServiceImpl",
+          "methods": [
+            "querySort"
+          ],
+          "properties": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 43
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONUtil",
+          "specifiers": [
+            "JSONUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.ShopType",
+          "specifiers": [
+            "ShopType"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.ShopTypeMapper",
+          "specifiers": [
+            "ShopTypeMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IShopTypeService",
+          "specifiers": [
+            "IShopTypeService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [
+        "querySort",
+        "ShopTypeServiceImpl"
+      ],
+      "totalLines": 71,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java",
+      "contentHash": "768b9468bae240efa6418940c9e848dd6a60dcd20bd070b4bd66549bea3ed687",
+      "functions": [],
+      "classes": [
+        {
+          "name": "UserInfoServiceImpl",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.UserInfo",
+          "specifiers": [
+            "UserInfo"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.UserInfoMapper",
+          "specifiers": [
+            "UserInfoMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserInfoService",
+          "specifiers": [
+            "IUserInfoService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        }
+      ],
+      "exports": [
+        "UserInfoServiceImpl"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/UserServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+      "contentHash": "9430585072b61e4fb8092d3b4180719f64425b7d1a067b6fc425d16ebe4e9cc1",
+      "functions": [
+        {
+          "name": "sendCode",
+          "params": [
+            "phone",
+            "session"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 18
+        },
+        {
+          "name": "login",
+          "params": [
+            "loginForm",
+            "session"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 40
+        },
+        {
+          "name": "sign",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 15
+        },
+        {
+          "name": "signCount",
+          "params": [],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 41
+        },
+        {
+          "name": "createUserWithPhone",
+          "params": [
+            "phone"
+          ],
+          "returnType": "User",
+          "exported": false,
+          "lineCount": 9
+        }
+      ],
+      "classes": [
+        {
+          "name": "UserServiceImpl",
+          "methods": [
+            "sendCode",
+            "login",
+            "sign",
+            "signCount",
+            "createUserWithPhone"
+          ],
+          "properties": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 147
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.bean.copier.CopyOptions",
+          "specifiers": [
+            "CopyOptions"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.lang.UUID",
+          "specifiers": [
+            "UUID"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.RandomUtil",
+          "specifiers": [
+            "RandomUtil"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.conditions.query.LambdaQueryChainWrapper",
+          "specifiers": [
+            "LambdaQueryChainWrapper"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.LoginFormDTO",
+          "specifiers": [
+            "LoginFormDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.UserMapper",
+          "specifiers": [
+            "UserMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserService",
+          "specifiers": [
+            "IUserService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.connection.BitFieldSubCommands",
+          "specifiers": [
+            "BitFieldSubCommands"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpSession",
+          "specifiers": [
+            "HttpSession"
+          ]
+        },
+        {
+          "source": "java.time.LocalDate",
+          "specifiers": [
+            "LocalDate"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.time.format.DateTimeFormatter",
+          "specifiers": [
+            "DateTimeFormatter"
+          ]
+        },
+        {
+          "source": "java.util.HashMap",
+          "specifiers": [
+            "HashMap"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.Map",
+          "specifiers": [
+            "Map"
+          ]
+        },
+        {
+          "source": "java.util.Objects",
+          "specifiers": [
+            "Objects"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants.USER_SIGN_KEY",
+          "specifiers": [
+            "USER_SIGN_KEY"
+          ]
+        }
+      ],
+      "exports": [
+        "sendCode",
+        "login",
+        "sign",
+        "signCount",
+        "UserServiceImpl"
+      ],
+      "totalLines": 190,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+      "contentHash": "f0fc6b91f0467056b796098ddcb7bd9f34a74f41e71b24e38457201953eabbf5",
+      "functions": [
+        {
+          "name": "handleVoucherOrder",
+          "params": [
+            "voucherOrder"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 24
+        },
+        {
+          "name": "seckillVoucher",
+          "params": [
+            "voucherId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 43
+        },
+        {
+          "name": "createVoucherOrder",
+          "params": [
+            "voucherOrder"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 27
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherOrderServiceImpl",
+          "methods": [
+            "handleVoucherOrder",
+            "seckillVoucher",
+            "createVoucherOrder"
+          ],
+          "properties": [
+            "seckillVoucherService",
+            "rabbitTemplate",
+            "redisIdWorker",
+            "stringRedisTemplate",
+            "redissonClient",
+            "SECKILL_SCRIPT",
+            "proxy"
+          ],
+          "exported": true,
+          "lineCount": 272
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.bean.BeanUtil",
+          "specifiers": [
+            "BeanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONUtil",
+          "specifiers": [
+            "JSONUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.VoucherOrder",
+          "specifiers": [
+            "VoucherOrder"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.VoucherOrderMapper",
+          "specifiers": [
+            "VoucherOrderMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.ISeckillVoucherService",
+          "specifiers": [
+            "ISeckillVoucherService"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IVoucherOrderService",
+          "specifiers": [
+            "IVoucherOrderService"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisIdWorker",
+          "specifiers": [
+            "RedisIdWorker"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.UserHolder",
+          "specifiers": [
+            "UserHolder"
+          ]
+        },
+        {
+          "source": "com.rabbitmq.client.Channel",
+          "specifiers": [
+            "Channel"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.apache.ibatis.javassist.bytecode.stackmap.BasicBlock",
+          "specifiers": [
+            "BasicBlock"
+          ]
+        },
+        {
+          "source": "org.redisson.api.RLock",
+          "specifiers": [
+            "RLock"
+          ]
+        },
+        {
+          "source": "org.redisson.api.RedissonClient",
+          "specifiers": [
+            "RedissonClient"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.core.Message",
+          "specifiers": [
+            "Message"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.rabbit.annotation.RabbitListener",
+          "specifiers": [
+            "RabbitListener"
+          ]
+        },
+        {
+          "source": "org.springframework.amqp.rabbit.core.RabbitTemplate",
+          "specifiers": [
+            "RabbitTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.aop.framework.AopContext",
+          "specifiers": [
+            "AopContext"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Value",
+          "specifiers": [
+            "Value"
+          ]
+        },
+        {
+          "source": "org.springframework.core.io.ClassPathResource",
+          "specifiers": [
+            "ClassPathResource"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.connection.stream",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.script.DefaultRedisScript",
+          "specifiers": [
+            "DefaultRedisScript"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "org.springframework.transaction.annotation.Transactional",
+          "specifiers": [
+            "Transactional"
+          ]
+        },
+        {
+          "source": "javax.annotation.PostConstruct",
+          "specifiers": [
+            "PostConstruct"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.time.Duration",
+          "specifiers": [
+            "Duration"
+          ]
+        },
+        {
+          "source": "java.util.Collections",
+          "specifiers": [
+            "Collections"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.Map",
+          "specifiers": [
+            "Map"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.ArrayBlockingQueue",
+          "specifiers": [
+            "ArrayBlockingQueue"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.BlockingQueue",
+          "specifiers": [
+            "BlockingQueue"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.ExecutorService",
+          "specifiers": [
+            "ExecutorService"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.Executors",
+          "specifiers": [
+            "Executors"
+          ]
+        }
+      ],
+      "exports": [
+        "handleVoucherOrder",
+        "seckillVoucher",
+        "createVoucherOrder",
+        "VoucherOrderServiceImpl"
+      ],
+      "totalLines": 321,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java": {
+      "filePath": "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+      "contentHash": "cd1983504cc49005300c65f363d789e86ef7b28d064af8b913eb2def5653ea71",
+      "functions": [
+        {
+          "name": "queryVoucherOfShop",
+          "params": [
+            "shopId"
+          ],
+          "returnType": "Result",
+          "exported": true,
+          "lineCount": 7
+        },
+        {
+          "name": "addSeckillVoucher",
+          "params": [
+            "voucher"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 16
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherServiceImpl",
+          "methods": [
+            "queryVoucherOfShop",
+            "addSeckillVoucher"
+          ],
+          "properties": [
+            "seckillVoucherService",
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 33
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.impl.ServiceImpl",
+          "specifiers": [
+            "ServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Voucher",
+          "specifiers": [
+            "Voucher"
+          ]
+        },
+        {
+          "source": "com.hmdp.mapper.VoucherMapper",
+          "specifiers": [
+            "VoucherMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.SeckillVoucher",
+          "specifiers": [
+            "SeckillVoucher"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.ISeckillVoucherService",
+          "specifiers": [
+            "ISeckillVoucherService"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IVoucherService",
+          "specifiers": [
+            "IVoucherService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Service",
+          "specifiers": [
+            "Service"
+          ]
+        },
+        {
+          "source": "org.springframework.transaction.annotation.Transactional",
+          "specifiers": [
+            "Transactional"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants.SECKILL_STOCK_KEY",
+          "specifiers": [
+            "SECKILL_STOCK_KEY"
+          ]
+        }
+      ],
+      "exports": [
+        "queryVoucherOfShop",
+        "addSeckillVoucher",
+        "VoucherServiceImpl"
+      ],
+      "totalLines": 61,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/ISeckillVoucherService.java": {
+      "filePath": "src/main/java/com/hmdp/service/ISeckillVoucherService.java",
+      "contentHash": "cd033f6f45c1444ef1e64aad9fea279eb55f35256dcf06a450a82f8a8128d864",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ISeckillVoucherService",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.SeckillVoucher",
+          "specifiers": [
+            "SeckillVoucher"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "ISeckillVoucherService"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IShopService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IShopService.java",
+      "contentHash": "897a73e800ec3be5dbaa95a1356e882cb4d256fabc94e9949e467a99cb675a62",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IShopService",
+          "methods": [
+            "queryById",
+            "update",
+            "queryShopByType"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 7
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IShopService"
+      ],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IShopTypeService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IShopTypeService.java",
+      "contentHash": "55f1b9f11324c44a0e2859129809a4fc07986156fbea5a150bc2a32adfb1f267",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IShopTypeService",
+          "methods": [
+            "querySort"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.ShopType",
+          "specifiers": [
+            "ShopType"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        }
+      ],
+      "exports": [
+        "IShopTypeService"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IUserInfoService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IUserInfoService.java",
+      "contentHash": "f8156657bbbb3e2fc5338c312a636496c320fbe8830bc0325c830f2bdcf7fa94",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IUserInfoService",
+          "methods": [],
+          "properties": [],
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.UserInfo",
+          "specifiers": [
+            "UserInfo"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IUserInfoService"
+      ],
+      "totalLines": 17,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IUserService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IUserService.java",
+      "contentHash": "92f680e4256fee76222b1ad3bfc2a1eadc8da6e38dd4ef97d124d86cd4982503",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IUserService",
+          "methods": [
+            "sendCode",
+            "login",
+            "sign",
+            "signCount"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 10
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.LoginFormDTO",
+          "specifiers": [
+            "LoginFormDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "javax.servlet.http.HttpSession",
+          "specifiers": [
+            "HttpSession"
+          ]
+        }
+      ],
+      "exports": [
+        "IUserService"
+      ],
+      "totalLines": 28,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IVoucherOrderService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IVoucherOrderService.java",
+      "contentHash": "290b51b498516605504759a0d6c62a2c95e16f37f6e20b9fd651669c4cf11c89",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IVoucherOrderService",
+          "methods": [
+            "seckillVoucher",
+            "createVoucherOrder",
+            "handleVoucherOrder"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.VoucherOrder",
+          "specifiers": [
+            "VoucherOrder"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IVoucherOrderService"
+      ],
+      "totalLines": 23,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/service/IVoucherService.java": {
+      "filePath": "src/main/java/com/hmdp/service/IVoucherService.java",
+      "contentHash": "ea962234e24aa3117215ddf9581aa7a8d512d26c9da1688540199251a3bfc19a",
+      "functions": [],
+      "classes": [
+        {
+          "name": "IVoucherService",
+          "methods": [
+            "queryVoucherOfShop",
+            "addSeckillVoucher"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Voucher",
+          "specifiers": [
+            "Voucher"
+          ]
+        },
+        {
+          "source": "com.baomidou.mybatisplus.extension.service.IService",
+          "specifiers": [
+            "IService"
+          ]
+        }
+      ],
+      "exports": [
+        "IVoucherService"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/CacheClient.java": {
+      "filePath": "src/main/java/com/hmdp/utils/CacheClient.java",
+      "contentHash": "2520883df03b06f11f08a6ba5564bd4fde45290d5ed435932d54ddef42d223ec",
+      "functions": [
+        {
+          "name": "CacheClient",
+          "params": [
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "set",
+          "params": [
+            "key",
+            "value",
+            "time",
+            "unit"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "setWithLogicalExpire",
+          "params": [
+            "key",
+            "value",
+            "time",
+            "unit"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 8
+        },
+        {
+          "name": "queryWithPassThrough",
+          "params": [
+            "keyPrefix",
+            "id",
+            "type",
+            "dbFallback",
+            "time",
+            "unit"
+          ],
+          "returnType": "R",
+          "exported": true,
+          "lineCount": 29
+        },
+        {
+          "name": "queryWithLogicalExpire",
+          "params": [
+            "keyPrefix",
+            "id",
+            "type",
+            "dbFallback",
+            "time",
+            "unit"
+          ],
+          "returnType": "R",
+          "exported": true,
+          "lineCount": 49
+        },
+        {
+          "name": "tryLock",
+          "params": [
+            "key"
+          ],
+          "returnType": "boolean",
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "unLock",
+          "params": [
+            "key"
+          ],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "CacheClient",
+          "methods": [
+            "CacheClient",
+            "set",
+            "setWithLogicalExpire",
+            "queryWithPassThrough",
+            "queryWithLogicalExpire",
+            "tryLock",
+            "unLock"
+          ],
+          "properties": [
+            "stringRedisTemplate",
+            "CACHE_REBUILD_EXECUTOR"
+          ],
+          "exported": true,
+          "lineCount": 123
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.util.BooleanUtil",
+          "specifiers": [
+            "BooleanUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONObject",
+          "specifiers": [
+            "JSONObject"
+          ]
+        },
+        {
+          "source": "cn.hutool.json.JSONUtil",
+          "specifiers": [
+            "JSONUtil"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "lombok.extern.slf4j.Slf4j",
+          "specifiers": [
+            "Slf4j"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.ExecutorService",
+          "specifiers": [
+            "ExecutorService"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.Executors",
+          "specifiers": [
+            "Executors"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        },
+        {
+          "source": "java.util.function.Function",
+          "specifiers": [
+            "Function"
+          ]
+        }
+      ],
+      "exports": [
+        "CacheClient",
+        "set",
+        "setWithLogicalExpire",
+        "queryWithPassThrough",
+        "queryWithLogicalExpire",
+        "CacheClient"
+      ],
+      "totalLines": 141,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/ILock.java": {
+      "filePath": "src/main/java/com/hmdp/utils/ILock.java",
+      "contentHash": "7823534b6616772632cb94bce2dc74ab9ac5e7677dfb6fe743bf44047e24d72a",
+      "functions": [],
+      "classes": [
+        {
+          "name": "ILock",
+          "methods": [
+            "tryLock",
+            "delLock"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 13
+        }
+      ],
+      "imports": [],
+      "exports": [
+        "ILock"
+      ],
+      "totalLines": 16,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/PasswordEncoder.java": {
+      "filePath": "src/main/java/com/hmdp/utils/PasswordEncoder.java",
+      "contentHash": "aea5cdc300b6a9c2c38067aa5c4d54a1c895470884e50338815166bcd925a1a0",
+      "functions": [
+        {
+          "name": "encode",
+          "params": [
+            "password"
+          ],
+          "returnType": "String",
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "encode",
+          "params": [
+            "password",
+            "salt"
+          ],
+          "returnType": "String",
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "matches",
+          "params": [
+            "encodedPassword",
+            "rawPassword"
+          ],
+          "returnType": "Boolean",
+          "exported": true,
+          "lineCount": 13
+        }
+      ],
+      "classes": [
+        {
+          "name": "PasswordEncoder",
+          "methods": [
+            "encode",
+            "encode",
+            "matches"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 26
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.util.RandomUtil",
+          "specifiers": [
+            "RandomUtil"
+          ]
+        },
+        {
+          "source": "org.springframework.util.DigestUtils",
+          "specifiers": [
+            "DigestUtils"
+          ]
+        },
+        {
+          "source": "java.nio.charset.StandardCharsets",
+          "specifiers": [
+            "StandardCharsets"
+          ]
+        }
+      ],
+      "exports": [
+        "encode",
+        "matches",
+        "PasswordEncoder"
+      ],
+      "totalLines": 35,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/RedisConstants.java": {
+      "filePath": "src/main/java/com/hmdp/utils/RedisConstants.java",
+      "contentHash": "4fd1bc67019877a858c05efbc589c9f7e5f57e1800beffdff2c896ecf906945e",
+      "functions": [],
+      "classes": [
+        {
+          "name": "RedisConstants",
+          "methods": [],
+          "properties": [
+            "LOGIN_CODE_KEY",
+            "LOGIN_CODE_TTL",
+            "LOGIN_USER_KEY",
+            "LOGIN_USER_TTL",
+            "CACHE_NULL_TTL",
+            "CACHE_SHOP_TTL",
+            "CACHE_SHOP_KEY",
+            "LOCK_SHOP_KEY",
+            "LOCK_SHOP_TTL",
+            "SECKILL_STOCK_KEY",
+            "BLOG_LIKED_KEY",
+            "FEED_KEY",
+            "SHOP_GEO_KEY",
+            "USER_SIGN_KEY",
+            "SHOP_TYPE_KEY",
+            "SHOP_TYPE_LONG"
+          ],
+          "exported": true,
+          "lineCount": 23
+        }
+      ],
+      "imports": [],
+      "exports": [
+        "LOGIN_CODE_KEY",
+        "LOGIN_CODE_TTL",
+        "LOGIN_USER_KEY",
+        "LOGIN_USER_TTL",
+        "CACHE_NULL_TTL",
+        "CACHE_SHOP_TTL",
+        "CACHE_SHOP_KEY",
+        "LOCK_SHOP_KEY",
+        "LOCK_SHOP_TTL",
+        "SECKILL_STOCK_KEY",
+        "BLOG_LIKED_KEY",
+        "FEED_KEY",
+        "SHOP_GEO_KEY",
+        "USER_SIGN_KEY",
+        "SHOP_TYPE_KEY",
+        "SHOP_TYPE_LONG",
+        "RedisConstants"
+      ],
+      "totalLines": 26,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/RedisData.java": {
+      "filePath": "src/main/java/com/hmdp/utils/RedisData.java",
+      "contentHash": "2356a42299fde48cda3a6dcd274f8bdf3f4ec8f3c49deff135f97067af29dfd3",
+      "functions": [],
+      "classes": [
+        {
+          "name": "RedisData",
+          "methods": [],
+          "properties": [
+            "expireTime",
+            "data"
+          ],
+          "exported": true,
+          "lineCount": 8
+        }
+      ],
+      "imports": [
+        {
+          "source": "lombok.Data",
+          "specifiers": [
+            "Data"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        }
+      ],
+      "exports": [
+        "RedisData"
+      ],
+      "totalLines": 15,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/RedisIdWorker.java": {
+      "filePath": "src/main/java/com/hmdp/utils/RedisIdWorker.java",
+      "contentHash": "2a4726b98a067ef15342569e48b1743912e2934d62f882333e017b7aef0d5423",
+      "functions": [
+        {
+          "name": "nextId",
+          "params": [
+            "keyPrefix"
+          ],
+          "returnType": "Long",
+          "exported": true,
+          "lineCount": 14
+        }
+      ],
+      "classes": [
+        {
+          "name": "RedisIdWorker",
+          "methods": [
+            "nextId"
+          ],
+          "properties": [
+            "BEGIN_TIMESTAMP",
+            "COUNT_BITS",
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 26
+        }
+      ],
+      "imports": [
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.stereotype.Component",
+          "specifiers": [
+            "Component"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.time.LocalDateTime",
+          "specifiers": [
+            "LocalDateTime"
+          ]
+        },
+        {
+          "source": "java.time.ZoneOffset",
+          "specifiers": [
+            "ZoneOffset"
+          ]
+        },
+        {
+          "source": "java.time.format.DateTimeFormatter",
+          "specifiers": [
+            "DateTimeFormatter"
+          ]
+        }
+      ],
+      "exports": [
+        "nextId",
+        "RedisIdWorker"
+      ],
+      "totalLines": 37,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/RegexPatterns.java": {
+      "filePath": "src/main/java/com/hmdp/utils/RegexPatterns.java",
+      "contentHash": "dba19af55505a39bc6b147a95db055c228084b2d90830fbf3a513afcdf15464e",
+      "functions": [],
+      "classes": [
+        {
+          "name": "RegexPatterns",
+          "methods": [],
+          "properties": [
+            "PHONE_REGEX",
+            "EMAIL_REGEX",
+            "PASSWORD_REGEX",
+            "VERIFY_CODE_REGEX"
+          ],
+          "exported": true,
+          "lineCount": 19
+        }
+      ],
+      "imports": [],
+      "exports": [
+        "PHONE_REGEX",
+        "EMAIL_REGEX",
+        "PASSWORD_REGEX",
+        "VERIFY_CODE_REGEX",
+        "RegexPatterns"
+      ],
+      "totalLines": 25,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/RegexUtils.java": {
+      "filePath": "src/main/java/com/hmdp/utils/RegexUtils.java",
+      "contentHash": "1063fb4e191803461a75ca72544e8b964c814b1302ecdfbca709f70c8ebc293b",
+      "functions": [
+        {
+          "name": "isPhoneInvalid",
+          "params": [
+            "phone"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "isEmailInvalid",
+          "params": [
+            "email"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "isCodeInvalid",
+          "params": [
+            "code"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "mismatch",
+          "params": [
+            "str",
+            "regex"
+          ],
+          "returnType": "boolean",
+          "exported": false,
+          "lineCount": 6
+        }
+      ],
+      "classes": [
+        {
+          "name": "RegexUtils",
+          "methods": [
+            "isPhoneInvalid",
+            "isEmailInvalid",
+            "isCodeInvalid",
+            "mismatch"
+          ],
+          "properties": [],
+          "exported": true,
+          "lineCount": 35
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.util.StrUtil",
+          "specifiers": [
+            "StrUtil"
+          ]
+        }
+      ],
+      "exports": [
+        "isPhoneInvalid",
+        "isEmailInvalid",
+        "isCodeInvalid",
+        "RegexUtils"
+      ],
+      "totalLines": 43,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/SimpleRedisLock.java": {
+      "filePath": "src/main/java/com/hmdp/utils/SimpleRedisLock.java",
+      "contentHash": "04bc473be1cf08e513a195fe13d75aede85879bcdd259e00e21cddf97d080535",
+      "functions": [
+        {
+          "name": "SimpleRedisLock",
+          "params": [
+            "name",
+            "stringRedisTemplate"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "tryLock",
+          "params": [
+            "timeoutSec"
+          ],
+          "returnType": "boolean",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "delLock",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 9
+        }
+      ],
+      "classes": [
+        {
+          "name": "SimpleRedisLock",
+          "methods": [
+            "SimpleRedisLock",
+            "tryLock",
+            "delLock"
+          ],
+          "properties": [
+            "name",
+            "stringRedisTemplate",
+            "KEY_PREFIX",
+            "ID_PREFIX",
+            "UNLOCK_SCRIPT"
+          ],
+          "exported": true,
+          "lineCount": 55
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.lang.UUID",
+          "specifiers": [
+            "UUID"
+          ]
+        },
+        {
+          "source": "org.springframework.core.io.ClassPathResource",
+          "specifiers": [
+            "ClassPathResource"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.script.DefaultRedisScript",
+          "specifiers": [
+            "DefaultRedisScript"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.support.collections.DefaultRedisList",
+          "specifiers": [
+            "DefaultRedisList"
+          ]
+        },
+        {
+          "source": "java.util.Collections",
+          "specifiers": [
+            "Collections"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        }
+      ],
+      "exports": [
+        "SimpleRedisLock",
+        "tryLock",
+        "delLock",
+        "SimpleRedisLock"
+      ],
+      "totalLines": 67,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/SystemConstants.java": {
+      "filePath": "src/main/java/com/hmdp/utils/SystemConstants.java",
+      "contentHash": "eef43d6baae3ceb57ead81cccbadc385283a139e5a8a245fc4578512a913e7fa",
+      "functions": [],
+      "classes": [
+        {
+          "name": "SystemConstants",
+          "methods": [],
+          "properties": [
+            "IMAGE_UPLOAD_DIR",
+            "USER_NICK_NAME_PREFIX",
+            "DEFAULT_PAGE_SIZE",
+            "MAX_PAGE_SIZE"
+          ],
+          "exported": true,
+          "lineCount": 6
+        }
+      ],
+      "imports": [],
+      "exports": [
+        "IMAGE_UPLOAD_DIR",
+        "USER_NICK_NAME_PREFIX",
+        "DEFAULT_PAGE_SIZE",
+        "MAX_PAGE_SIZE",
+        "SystemConstants"
+      ],
+      "totalLines": 9,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/java/com/hmdp/utils/UserHolder.java": {
+      "filePath": "src/main/java/com/hmdp/utils/UserHolder.java",
+      "contentHash": "5261cfa4b548ce6c1b297589fcf2fb7f05e1f94a2c7329d58c8c746dd6a697c2",
+      "functions": [
+        {
+          "name": "saveUser",
+          "params": [
+            "user"
+          ],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "getUser",
+          "params": [],
+          "returnType": "UserDTO",
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "removeUser",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 3
+        }
+      ],
+      "classes": [
+        {
+          "name": "UserHolder",
+          "methods": [
+            "saveUser",
+            "getUser",
+            "removeUser"
+          ],
+          "properties": [
+            "tl"
+          ],
+          "exported": true,
+          "lineCount": 15
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.dto.UserDTO",
+          "specifiers": [
+            "UserDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        }
+      ],
+      "exports": [
+        "saveUser",
+        "getUser",
+        "removeUser",
+        "UserHolder"
+      ],
+      "totalLines": 21,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/resources/application.yaml": {
+      "filePath": "src/main/resources/application.yaml",
+      "contentHash": "0ce22934597ccb70c9c52c872bbca2587d9f26697849eb06fe1224b5d6434d0e",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 33,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/resources/db/hmdp.sql": {
+      "filePath": "src/main/resources/db/hmdp.sql",
+      "contentHash": "aff9e3628b5de1eaf5dddb36c9e3957e0ab3198283963fba4b91704116ab049a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1285,
+      "hasStructuralAnalysis": true
+    },
+    "src/main/resources/mapper/VoucherMapper.xml": {
+      "filePath": "src/main/resources/mapper/VoucherMapper.xml",
+      "contentHash": "a0d8c7b3f172c8be2b92d6d088770fae38911f2248559b8f1f0fc4401fb202e7",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 14,
+      "hasStructuralAnalysis": false
+    },
+    "src/main/resources/seckill.lua": {
+      "filePath": "src/main/resources/seckill.lua",
+      "contentHash": "320135856e21206002ba75da7111ba3b141143358feda0f6086119af1ac5e200",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 37,
+      "hasStructuralAnalysis": false
+    },
+    "src/main/resources/unLock.lua": {
+      "filePath": "src/main/resources/unLock.lua",
+      "contentHash": "fe738b7f407402dbf418dc1245ee2256ebafac611080f9cd3d8db0547b68e905",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 6,
+      "hasStructuralAnalysis": false
+    },
+    "src/test/java/com/hmdp/HmDianPingApplicationTests.java": {
+      "filePath": "src/test/java/com/hmdp/HmDianPingApplicationTests.java",
+      "contentHash": "08762b5dedb3765ba54bb26ade22015abc5a639821e7990cb0b2707f05fd19e0",
+      "functions": [
+        {
+          "name": "testSaveShop",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "testIdWorker",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 19
+        },
+        {
+          "name": "loadShopDate",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 26
+        }
+      ],
+      "classes": [
+        {
+          "name": "HmDianPingApplicationTests",
+          "methods": [
+            "testSaveShop",
+            "testIdWorker",
+            "loadShopDate"
+          ],
+          "properties": [
+            "shopService",
+            "redisIdWorker",
+            "client",
+            "stringRedisTemplate",
+            "es"
+          ],
+          "exported": false,
+          "lineCount": 70
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.impl.ShopServiceImpl",
+          "specifiers": [
+            "ShopServiceImpl"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.CacheClient",
+          "specifiers": [
+            "CacheClient"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisIdWorker",
+          "specifiers": [
+            "RedisIdWorker"
+          ]
+        },
+        {
+          "source": "org.junit.jupiter.api.Test",
+          "specifiers": [
+            "Test"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.test.context.SpringBootTest",
+          "specifiers": [
+            "SpringBootTest"
+          ]
+        },
+        {
+          "source": "org.springframework.data.geo.Point",
+          "specifiers": [
+            "Point"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.connection.RedisGeoCommands",
+          "specifiers": [
+            "RedisGeoCommands"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.awt",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "java.util.ArrayList",
+          "specifiers": [
+            "ArrayList"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.Map",
+          "specifiers": [
+            "Map"
+          ]
+        },
+        {
+          "source": "java.util.concurrent",
+          "specifiers": [
+            "*"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants.SHOP_GEO_KEY",
+          "specifiers": [
+            "SHOP_GEO_KEY"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 94,
+      "hasStructuralAnalysis": true
+    },
+    "src/test/java/com/hmdp/ShopCacheTest.java": {
+      "filePath": "src/test/java/com/hmdp/ShopCacheTest.java",
+      "contentHash": "7cec0c66a01287c8b500bab7e79ea555de5ff1b0ed1a29ebd62bd5352d4f6e05",
+      "functions": [
+        {
+          "name": "testCacheAllShops",
+          "params": [],
+          "returnType": "void",
+          "exported": true,
+          "lineCount": 16
+        }
+      ],
+      "classes": [
+        {
+          "name": "ShopCacheTest",
+          "methods": [
+            "testCacheAllShops"
+          ],
+          "properties": [
+            "shopService",
+            "stringRedisTemplate",
+            "cacheClient"
+          ],
+          "exported": true,
+          "lineCount": 29
+        }
+      ],
+      "imports": [
+        {
+          "source": "com.hmdp.entity.Shop",
+          "specifiers": [
+            "Shop"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IShopService",
+          "specifiers": [
+            "IShopService"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.CacheClient",
+          "specifiers": [
+            "CacheClient"
+          ]
+        },
+        {
+          "source": "com.hmdp.utils.RedisConstants",
+          "specifiers": [
+            "RedisConstants"
+          ]
+        },
+        {
+          "source": "org.junit.jupiter.api.Test",
+          "specifiers": [
+            "Test"
+          ]
+        },
+        {
+          "source": "org.springframework.beans.factory.annotation.Autowired",
+          "specifiers": [
+            "Autowired"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.test.context.SpringBootTest",
+          "specifiers": [
+            "SpringBootTest"
+          ]
+        },
+        {
+          "source": "org.springframework.data.redis.core.StringRedisTemplate",
+          "specifiers": [
+            "StringRedisTemplate"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.TimeUnit",
+          "specifiers": [
+            "TimeUnit"
+          ]
+        }
+      ],
+      "exports": [
+        "testCacheAllShops",
+        "ShopCacheTest"
+      ],
+      "totalLines": 44,
+      "hasStructuralAnalysis": true
+    },
+    "src/test/java/com/hmdp/tokens.txt": {
+      "filePath": "src/test/java/com/hmdp/tokens.txt",
+      "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": false
+    },
+    "src/test/java/com/hmdp/VoucherOrderControllerTest.java": {
+      "filePath": "src/test/java/com/hmdp/VoucherOrderControllerTest.java",
+      "contentHash": "bf4e8d5bd1e1ae6b0e7e7520420e50cdf3b1600d0d184db902d7cc07121267ab",
+      "functions": [
+        {
+          "name": "login",
+          "params": [],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 46
+        },
+        {
+          "name": "writeToTxt",
+          "params": [
+            "list",
+            "suffixPath"
+          ],
+          "returnType": "void",
+          "exported": false,
+          "lineCount": 15
+        }
+      ],
+      "classes": [
+        {
+          "name": "VoucherOrderControllerTest",
+          "methods": [
+            "login",
+            "writeToTxt"
+          ],
+          "properties": [
+            "mockMvc",
+            "userService",
+            "mapper"
+          ],
+          "exported": false,
+          "lineCount": 78
+        }
+      ],
+      "imports": [
+        {
+          "source": "cn.hutool.core.lang.Assert",
+          "specifiers": [
+            "Assert"
+          ]
+        },
+        {
+          "source": "cn.hutool.core.thread.ThreadUtil",
+          "specifiers": [
+            "ThreadUtil"
+          ]
+        },
+        {
+          "source": "com.fasterxml.jackson.databind.ObjectMapper",
+          "specifiers": [
+            "ObjectMapper"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.LoginFormDTO",
+          "specifiers": [
+            "LoginFormDTO"
+          ]
+        },
+        {
+          "source": "com.hmdp.dto.Result",
+          "specifiers": [
+            "Result"
+          ]
+        },
+        {
+          "source": "com.hmdp.entity.User",
+          "specifiers": [
+            "User"
+          ]
+        },
+        {
+          "source": "com.hmdp.service.IUserService",
+          "specifiers": [
+            "IUserService"
+          ]
+        },
+        {
+          "source": "lombok.Builder",
+          "specifiers": [
+            "Builder"
+          ]
+        },
+        {
+          "source": "lombok.SneakyThrows",
+          "specifiers": [
+            "SneakyThrows"
+          ]
+        },
+        {
+          "source": "org.junit.jupiter.api.DisplayName",
+          "specifiers": [
+            "DisplayName"
+          ]
+        },
+        {
+          "source": "org.junit.jupiter.api.Test",
+          "specifiers": [
+            "Test"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc",
+          "specifiers": [
+            "AutoConfigureMockMvc"
+          ]
+        },
+        {
+          "source": "org.springframework.boot.test.context.SpringBootTest",
+          "specifiers": [
+            "SpringBootTest"
+          ]
+        },
+        {
+          "source": "org.springframework.http.MediaType",
+          "specifiers": [
+            "MediaType"
+          ]
+        },
+        {
+          "source": "org.springframework.test.web.servlet.MockMvc",
+          "specifiers": [
+            "MockMvc"
+          ]
+        },
+        {
+          "source": "org.springframework.test.web.servlet.request.MockMvcRequestBuilders",
+          "specifiers": [
+            "MockMvcRequestBuilders"
+          ]
+        },
+        {
+          "source": "org.springframework.test.web.servlet.result.MockMvcResultMatchers",
+          "specifiers": [
+            "MockMvcResultMatchers"
+          ]
+        },
+        {
+          "source": "javax.annotation.Resource",
+          "specifiers": [
+            "Resource"
+          ]
+        },
+        {
+          "source": "java.io.BufferedWriter",
+          "specifiers": [
+            "BufferedWriter"
+          ]
+        },
+        {
+          "source": "java.io.File",
+          "specifiers": [
+            "File"
+          ]
+        },
+        {
+          "source": "java.io.FileOutputStream",
+          "specifiers": [
+            "FileOutputStream"
+          ]
+        },
+        {
+          "source": "java.io.OutputStreamWriter",
+          "specifiers": [
+            "OutputStreamWriter"
+          ]
+        },
+        {
+          "source": "java.nio.charset.StandardCharsets",
+          "specifiers": [
+            "StandardCharsets"
+          ]
+        },
+        {
+          "source": "java.util.List",
+          "specifiers": [
+            "List"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.CopyOnWriteArrayList",
+          "specifiers": [
+            "CopyOnWriteArrayList"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.CountDownLatch",
+          "specifiers": [
+            "CountDownLatch"
+          ]
+        },
+        {
+          "source": "java.util.concurrent.ExecutorService",
+          "specifiers": [
+            "ExecutorService"
+          ]
+        },
+        {
+          "source": "java.util.stream.Collectors",
+          "specifiers": [
+            "Collectors"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 110,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

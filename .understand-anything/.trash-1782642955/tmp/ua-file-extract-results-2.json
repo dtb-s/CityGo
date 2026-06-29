@@ -1,0 +1,1177 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "src/main/java/com/hmdp/entity/Blog.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 95,
+      "nonEmptyLines": 81,
+      "classes": [
+        {
+          "name": "Blog",
+          "startLine": 22,
+          "endLine": 95,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "shopId",
+            "userId",
+            "icon",
+            "name",
+            "isLike",
+            "title",
+            "images",
+            "content",
+            "liked",
+            "comments",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Blog",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/BlogComments.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 65,
+      "classes": [
+        {
+          "name": "BlogComments",
+          "startLine": 21,
+          "endLine": 81,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "blogId",
+            "parentId",
+            "answerId",
+            "content",
+            "liked",
+            "status",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "BlogComments",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/Follow.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 51,
+      "nonEmptyLines": 41,
+      "classes": [
+        {
+          "name": "Follow",
+          "startLine": 21,
+          "endLine": 51,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "followUserId",
+            "createTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Follow",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/SeckillVoucher.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 49,
+      "classes": [
+        {
+          "name": "SeckillVoucher",
+          "startLine": 21,
+          "endLine": 61,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "voucherId",
+            "stock",
+            "createTime",
+            "beginTime",
+            "endTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "SeckillVoucher",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/Shop.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 109,
+      "nonEmptyLines": 88,
+      "classes": [
+        {
+          "name": "Shop",
+          "startLine": 22,
+          "endLine": 109,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "name",
+            "typeId",
+            "images",
+            "area",
+            "address",
+            "x",
+            "y",
+            "avgPrice",
+            "sold",
+            "comments",
+            "score",
+            "openHours",
+            "createTime",
+            "updateTime",
+            "distance"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Shop",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/ShopType.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 52,
+      "classes": [
+        {
+          "name": "ShopType",
+          "startLine": 22,
+          "endLine": 64,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "name",
+            "icon",
+            "sort",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "ShopType",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/User.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 53,
+      "classes": [
+        {
+          "name": "User",
+          "startLine": 21,
+          "endLine": 66,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "phone",
+            "password",
+            "nickName",
+            "icon",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "User",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/UserInfo.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 87,
+      "nonEmptyLines": 70,
+      "classes": [
+        {
+          "name": "UserInfo",
+          "startLine": 22,
+          "endLine": 87,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "userId",
+            "city",
+            "introduce",
+            "fans",
+            "followee",
+            "gender",
+            "birthday",
+            "credits",
+            "level",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "UserInfo",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/Voucher.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 105,
+      "nonEmptyLines": 85,
+      "classes": [
+        {
+          "name": "Voucher",
+          "startLine": 22,
+          "endLine": 105,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "shopId",
+            "title",
+            "subTitle",
+            "rules",
+            "payValue",
+            "actualValue",
+            "type",
+            "status",
+            "stock",
+            "beginTime",
+            "endTime",
+            "createTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "Voucher",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/entity/VoucherOrder.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 65,
+      "classes": [
+        {
+          "name": "VoucherOrder",
+          "startLine": 21,
+          "endLine": 81,
+          "methods": [],
+          "properties": [
+            "serialVersionUID",
+            "id",
+            "userId",
+            "voucherId",
+            "payType",
+            "status",
+            "createTime",
+            "payTime",
+            "useTime",
+            "refundTime",
+            "updateTime"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "VoucherOrder",
+          "line": 21,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/HmDianPingApplication.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 17,
+      "functions": [
+        {
+          "name": "main",
+          "startLine": 16,
+          "endLine": 18,
+          "params": [
+            "args"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "HmDianPingApplication",
+          "startLine": 10,
+          "endLine": 20,
+          "methods": [
+            "main"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "main",
+          "line": 16,
+          "isDefault": false
+        },
+        {
+          "name": "HmDianPingApplication",
+          "line": 10,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "main",
+          "callee": "SpringApplication.run",
+          "lineNumber": 17
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/interceptor/LoginInterceptor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 32,
+      "functions": [
+        {
+          "name": "preHandle",
+          "startLine": 23,
+          "endLine": 34,
+          "params": [
+            "request",
+            "response",
+            "handler"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "LoginInterceptor",
+          "startLine": 22,
+          "endLine": 35,
+          "methods": [
+            "preHandle"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "preHandle",
+          "line": 23,
+          "isDefault": false
+        },
+        {
+          "name": "LoginInterceptor",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "preHandle",
+          "callee": "UserHolder.getUser",
+          "lineNumber": 26
+        },
+        {
+          "caller": "preHandle",
+          "callee": "response.setStatus",
+          "lineNumber": 28
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 2,
+        "functionCount": 1,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 59,
+      "nonEmptyLines": 51,
+      "functions": [
+        {
+          "name": "RefreshTokenInterceptor",
+          "startLine": 26,
+          "endLine": 28,
+          "params": [
+            "stringRedisTemplate"
+          ]
+        },
+        {
+          "name": "preHandle",
+          "startLine": 31,
+          "endLine": 53,
+          "params": [
+            "request",
+            "response",
+            "handler"
+          ]
+        },
+        {
+          "name": "afterCompletion",
+          "startLine": 55,
+          "endLine": 58,
+          "params": [
+            "request",
+            "response",
+            "handler",
+            "ex"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "RefreshTokenInterceptor",
+          "startLine": 22,
+          "endLine": 59,
+          "methods": [
+            "RefreshTokenInterceptor",
+            "preHandle",
+            "afterCompletion"
+          ],
+          "properties": [
+            "stringRedisTemplate"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "RefreshTokenInterceptor",
+          "line": 26,
+          "isDefault": false
+        },
+        {
+          "name": "preHandle",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "afterCompletion",
+          "line": 55,
+          "isDefault": false
+        },
+        {
+          "name": "RefreshTokenInterceptor",
+          "line": 22,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "preHandle",
+          "callee": "request.getHeader",
+          "lineNumber": 34
+        },
+        {
+          "caller": "preHandle",
+          "callee": "StrUtil.isBlank",
+          "lineNumber": 36
+        },
+        {
+          "caller": "preHandle",
+          "callee": "stringRedisTemplate.opsForHash().entries",
+          "lineNumber": 40
+        },
+        {
+          "caller": "preHandle",
+          "callee": "stringRedisTemplate.opsForHash",
+          "lineNumber": 40
+        },
+        {
+          "caller": "preHandle",
+          "callee": "map.isEmpty",
+          "lineNumber": 42
+        },
+        {
+          "caller": "preHandle",
+          "callee": "BeanUtil.fillBeanWithMap",
+          "lineNumber": 46
+        },
+        {
+          "caller": "preHandle",
+          "callee": "new UserDTO",
+          "lineNumber": 46
+        },
+        {
+          "caller": "preHandle",
+          "callee": "UserHolder.saveUser",
+          "lineNumber": 48
+        },
+        {
+          "caller": "preHandle",
+          "callee": "stringRedisTemplate.expire",
+          "lineNumber": 50
+        },
+        {
+          "caller": "afterCompletion",
+          "callee": "HandlerInterceptor.afterCompletion",
+          "lineNumber": 57
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 4,
+        "functionCount": 3,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/listener/SeckillVoucherListener.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 59,
+      "functions": [
+        {
+          "name": "receivedA",
+          "startLine": 31,
+          "endLine": 45,
+          "params": [
+            "message",
+            "channel"
+          ]
+        },
+        {
+          "name": "receivedD",
+          "startLine": 52,
+          "endLine": 66,
+          "params": [
+            "message"
+          ]
+        }
+      ],
+      "classes": [
+        {
+          "name": "SeckillVoucherListener",
+          "startLine": 16,
+          "endLine": 67,
+          "methods": [
+            "receivedA",
+            "receivedD"
+          ],
+          "properties": [
+            "seckillVoucherService",
+            "voucherOrderService"
+          ]
+        }
+      ],
+      "exports": [
+        {
+          "name": "receivedA",
+          "line": 31,
+          "isDefault": false
+        },
+        {
+          "name": "receivedD",
+          "line": 52,
+          "isDefault": false
+        },
+        {
+          "name": "SeckillVoucherListener",
+          "line": 16,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "receivedA",
+          "callee": "new String",
+          "lineNumber": 33
+        },
+        {
+          "caller": "receivedA",
+          "callee": "message.getBody",
+          "lineNumber": 33
+        },
+        {
+          "caller": "receivedA",
+          "callee": "log.info",
+          "lineNumber": 34
+        },
+        {
+          "caller": "receivedA",
+          "callee": "JSONUtil.toBean",
+          "lineNumber": 35
+        },
+        {
+          "caller": "receivedA",
+          "callee": "log.info",
+          "lineNumber": 36
+        },
+        {
+          "caller": "receivedA",
+          "callee": "voucherOrder.toString",
+          "lineNumber": 36
+        },
+        {
+          "caller": "receivedA",
+          "callee": "voucherOrderService.save",
+          "lineNumber": 37
+        },
+        {
+          "caller": "receivedA",
+          "callee": "voucherOrder.getVoucherId",
+          "lineNumber": 39
+        },
+        {
+          "caller": "receivedA",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\") // set stock = stock - 1\r\n                .eq(\"voucher_id\", voucherId).gt(\"stock\", 0).update",
+          "lineNumber": 40
+        },
+        {
+          "caller": "receivedA",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\") // set stock = stock - 1\r\n                .eq(\"voucher_id\", voucherId).gt",
+          "lineNumber": 40
+        },
+        {
+          "caller": "receivedA",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\").eq",
+          "lineNumber": 40
+        },
+        {
+          "caller": "receivedA",
+          "callee": "seckillVoucherService.update().setSql",
+          "lineNumber": 40
+        },
+        {
+          "caller": "receivedA",
+          "callee": "seckillVoucherService.update",
+          "lineNumber": 40
+        },
+        {
+          "caller": "receivedD",
+          "callee": "log.info",
+          "lineNumber": 54
+        },
+        {
+          "caller": "receivedD",
+          "callee": "new String",
+          "lineNumber": 55
+        },
+        {
+          "caller": "receivedD",
+          "callee": "message.getBody",
+          "lineNumber": 55
+        },
+        {
+          "caller": "receivedD",
+          "callee": "JSONUtil.toBean",
+          "lineNumber": 56
+        },
+        {
+          "caller": "receivedD",
+          "callee": "log.info",
+          "lineNumber": 57
+        },
+        {
+          "caller": "receivedD",
+          "callee": "voucherOrder.toString",
+          "lineNumber": 57
+        },
+        {
+          "caller": "receivedD",
+          "callee": "voucherOrderService.save",
+          "lineNumber": 58
+        },
+        {
+          "caller": "receivedD",
+          "callee": "voucherOrder.getVoucherId",
+          "lineNumber": 60
+        },
+        {
+          "caller": "receivedD",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\") // set stock = stock - 1\r\n                .eq(\"voucher_id\", voucherId).gt(\"stock\", 0).update",
+          "lineNumber": 61
+        },
+        {
+          "caller": "receivedD",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\") // set stock = stock - 1\r\n                .eq(\"voucher_id\", voucherId).gt",
+          "lineNumber": 61
+        },
+        {
+          "caller": "receivedD",
+          "callee": "seckillVoucherService.update()\r\n                .setSql(\"stock = stock - 1\").eq",
+          "lineNumber": 61
+        },
+        {
+          "caller": "receivedD",
+          "callee": "seckillVoucherService.update().setSql",
+          "lineNumber": 61
+        },
+        {
+          "caller": "receivedD",
+          "callee": "seckillVoucherService.update",
+          "lineNumber": 61
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 3,
+        "functionCount": 2,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "BlogCommentsMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BlogCommentsMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/BlogMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "BlogMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "BlogMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/FollowMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "FollowMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "FollowMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "SeckillVoucherMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "SeckillVoucherMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/ShopMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "ShopMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ShopMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/ShopTypeMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "ShopTypeMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "ShopTypeMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/UserInfoMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "UserInfoMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UserInfoMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/UserMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "UserMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "UserMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/VoucherMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 20,
+      "nonEmptyLines": 16,
+      "classes": [
+        {
+          "name": "VoucherMapper",
+          "startLine": 17,
+          "endLine": 20,
+          "methods": [
+            "queryVoucherOfShop"
+          ],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VoucherMapper",
+          "line": 17,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "VoucherOrderMapper",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "VoucherOrderMapper",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    },
+    {
+      "path": "src/main/java/com/hmdp/service/IBlogCommentsService.java",
+      "language": "java",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 13,
+      "classes": [
+        {
+          "name": "IBlogCommentsService",
+          "startLine": 14,
+          "endLine": 16,
+          "methods": [],
+          "properties": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "IBlogCommentsService",
+          "line": 14,
+          "isDefault": false
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 1,
+        "functionCount": 0,
+        "classCount": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,1016 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 89,
+  "totalBatches": 4,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": [],
+    "api-test.http": [],
+    "mvnw": [],
+    "src/main/java/com/hmdp/config/MvcConfig.java": [
+      "addInterceptors",
+      "MvcConfig"
+    ],
+    "src/main/java/com/hmdp/config/MybatisConfig.java": [
+      "mybatisPlusInterceptor",
+      "MybatisConfig"
+    ],
+    "src/main/java/com/hmdp/config/QueueConfig.java": [
+      "X_EXCHANGE",
+      "Y_DEAD_LETTER_EXCHANGE",
+      "QUEUE_A",
+      "DEAD_LETTER_QUEUE_D",
+      "xExchange",
+      "yExchange",
+      "queueA",
+      "queueD",
+      "queueABindingX",
+      "queueDBindingY",
+      "QueueConfig"
+    ],
+    "src/main/java/com/hmdp/config/RedissonConfig.java": [
+      "redissonClient",
+      "RedissonConfig"
+    ],
+    "src/main/java/com/hmdp/config/WebExceptionAdvice.java": [
+      "handleRuntimeException",
+      "WebExceptionAdvice"
+    ],
+    "src/main/java/com/hmdp/controller/BlogCommentsController.java": [
+      "BlogCommentsController"
+    ],
+    "src/main/java/com/hmdp/controller/BlogController.java": [
+      "saveBlog",
+      "likeBlog",
+      "queryMyBlog",
+      "queryHotBlog",
+      "queryById",
+      "queryBlogLikes",
+      "queryBlogByUserId",
+      "queryBlogOfFollow",
+      "BlogController"
+    ],
+    "src/main/java/com/hmdp/controller/FollowController.java": [
+      "follow",
+      "follow",
+      "followCommons",
+      "FollowController"
+    ],
+    "src/main/java/com/hmdp/controller/ShopController.java": [
+      "shopService",
+      "queryShopById",
+      "saveShop",
+      "updateShop",
+      "queryShopByType",
+      "queryShopByName",
+      "ShopController"
+    ],
+    "src/main/java/com/hmdp/controller/ShopTypeController.java": [
+      "queryTypeList",
+      "ShopTypeController"
+    ],
+    "src/main/java/com/hmdp/controller/UploadController.java": [
+      "uploadImage",
+      "deleteBlogImg",
+      "UploadController"
+    ],
+    "src/main/java/com/hmdp/controller/UserController.java": [
+      "sendCode",
+      "login",
+      "logout",
+      "me",
+      "info",
+      "queryUserById",
+      "sign",
+      "signCount",
+      "UserController"
+    ],
+    "src/main/java/com/hmdp/controller/VoucherController.java": [
+      "addVoucher",
+      "addSeckillVoucher",
+      "queryVoucherOfShop",
+      "VoucherController"
+    ],
+    "src/main/java/com/hmdp/controller/VoucherOrderController.java": [
+      "seckillVoucher",
+      "VoucherOrderController"
+    ],
+    "src/main/java/com/hmdp/dto/LoginFormDTO.java": [
+      "LoginFormDTO"
+    ],
+    "src/main/java/com/hmdp/dto/Result.java": [
+      "ok",
+      "ok",
+      "ok",
+      "fail",
+      "Result"
+    ],
+    "src/main/java/com/hmdp/dto/ScrollResult.java": [
+      "ScrollResult"
+    ],
+    "src/main/java/com/hmdp/dto/UserDTO.java": [
+      "UserDTO"
+    ],
+    "src/main/java/com/hmdp/entity/Blog.java": [
+      "Blog"
+    ],
+    "src/main/java/com/hmdp/entity/BlogComments.java": [
+      "BlogComments"
+    ],
+    "src/main/java/com/hmdp/entity/Follow.java": [
+      "Follow"
+    ],
+    "src/main/java/com/hmdp/entity/SeckillVoucher.java": [
+      "SeckillVoucher"
+    ],
+    "src/main/java/com/hmdp/entity/Shop.java": [
+      "Shop"
+    ],
+    "src/main/java/com/hmdp/entity/ShopType.java": [
+      "ShopType"
+    ],
+    "src/main/java/com/hmdp/entity/User.java": [
+      "User"
+    ],
+    "src/main/java/com/hmdp/entity/UserInfo.java": [
+      "UserInfo"
+    ],
+    "src/main/java/com/hmdp/entity/Voucher.java": [
+      "Voucher"
+    ],
+    "src/main/java/com/hmdp/entity/VoucherOrder.java": [
+      "VoucherOrder"
+    ],
+    "src/main/java/com/hmdp/HmDianPingApplication.java": [
+      "main",
+      "HmDianPingApplication"
+    ],
+    "src/main/java/com/hmdp/interceptor/LoginInterceptor.java": [
+      "preHandle",
+      "LoginInterceptor"
+    ],
+    "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java": [
+      "RefreshTokenInterceptor",
+      "preHandle",
+      "afterCompletion",
+      "RefreshTokenInterceptor"
+    ],
+    "src/main/java/com/hmdp/listener/SeckillVoucherListener.java": [
+      "receivedA",
+      "receivedD",
+      "SeckillVoucherListener"
+    ],
+    "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java": [
+      "BlogCommentsMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/BlogMapper.java": [
+      "BlogMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/FollowMapper.java": [
+      "FollowMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java": [
+      "SeckillVoucherMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/ShopMapper.java": [
+      "ShopMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/ShopTypeMapper.java": [
+      "ShopTypeMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/UserInfoMapper.java": [
+      "UserInfoMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/UserMapper.java": [
+      "UserMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/VoucherMapper.java": [
+      "VoucherMapper"
+    ],
+    "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java": [
+      "VoucherOrderMapper"
+    ],
+    "src/main/java/com/hmdp/service/IBlogCommentsService.java": [
+      "IBlogCommentsService"
+    ],
+    "src/main/java/com/hmdp/service/IBlogService.java": [
+      "IBlogService"
+    ],
+    "src/main/java/com/hmdp/service/IFollowService.java": [
+      "IFollowService"
+    ],
+    "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java": [
+      "BlogCommentsServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java": [
+      "queryHotBlog",
+      "updateLike",
+      "queryBlogLikes",
+      "saveBlog",
+      "quertBlogOfFollow",
+      "queryBlogById",
+      "BlogServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java": [
+      "follow",
+      "isFollow",
+      "followCommons",
+      "FollowServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java": [
+      "SeckillVoucherServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java": [
+      "queryById",
+      "saveShop2Redis",
+      "update",
+      "queryShopByType",
+      "ShopServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java": [
+      "querySort",
+      "ShopTypeServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java": [
+      "UserInfoServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/UserServiceImpl.java": [
+      "sendCode",
+      "login",
+      "sign",
+      "signCount",
+      "UserServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java": [
+      "handleVoucherOrder",
+      "seckillVoucher",
+      "createVoucherOrder",
+      "VoucherOrderServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java": [
+      "queryVoucherOfShop",
+      "addSeckillVoucher",
+      "VoucherServiceImpl"
+    ],
+    "src/main/java/com/hmdp/service/ISeckillVoucherService.java": [
+      "ISeckillVoucherService"
+    ],
+    "src/main/java/com/hmdp/service/IShopService.java": [
+      "IShopService"
+    ],
+    "src/main/java/com/hmdp/service/IShopTypeService.java": [
+      "IShopTypeService"
+    ],
+    "src/main/java/com/hmdp/service/IUserInfoService.java": [
+      "IUserInfoService"
+    ],
+    "src/main/java/com/hmdp/service/IUserService.java": [
+      "IUserService"
+    ],
+    "src/main/java/com/hmdp/service/IVoucherOrderService.java": [
+      "IVoucherOrderService"
+    ],
+    "src/main/java/com/hmdp/service/IVoucherService.java": [
+      "IVoucherService"
+    ],
+    "src/main/java/com/hmdp/utils/CacheClient.java": [
+      "CacheClient",
+      "set",
+      "setWithLogicalExpire",
+      "queryWithPassThrough",
+      "queryWithLogicalExpire",
+      "CacheClient"
+    ],
+    "src/main/java/com/hmdp/utils/ILock.java": [
+      "ILock"
+    ],
+    "src/main/java/com/hmdp/utils/PasswordEncoder.java": [
+      "encode",
+      "matches",
+      "PasswordEncoder"
+    ],
+    "src/main/java/com/hmdp/utils/RedisConstants.java": [
+      "LOGIN_CODE_KEY",
+      "LOGIN_CODE_TTL",
+      "LOGIN_USER_KEY",
+      "LOGIN_USER_TTL",
+      "CACHE_NULL_TTL",
+      "CACHE_SHOP_TTL",
+      "CACHE_SHOP_KEY",
+      "LOCK_SHOP_KEY",
+      "LOCK_SHOP_TTL",
+      "SECKILL_STOCK_KEY",
+      "BLOG_LIKED_KEY",
+      "FEED_KEY",
+      "SHOP_GEO_KEY",
+      "USER_SIGN_KEY",
+      "SHOP_TYPE_KEY",
+      "SHOP_TYPE_LONG",
+      "RedisConstants"
+    ],
+    "src/main/java/com/hmdp/utils/RedisData.java": [
+      "RedisData"
+    ],
+    "src/main/java/com/hmdp/utils/RedisIdWorker.java": [
+      "nextId",
+      "RedisIdWorker"
+    ],
+    "src/main/java/com/hmdp/utils/RegexPatterns.java": [
+      "PHONE_REGEX",
+      "EMAIL_REGEX",
+      "PASSWORD_REGEX",
+      "VERIFY_CODE_REGEX",
+      "RegexPatterns"
+    ],
+    "src/main/java/com/hmdp/utils/RegexUtils.java": [
+      "isPhoneInvalid",
+      "isEmailInvalid",
+      "isCodeInvalid",
+      "RegexUtils"
+    ],
+    "src/main/java/com/hmdp/utils/SimpleRedisLock.java": [
+      "SimpleRedisLock",
+      "tryLock",
+      "delLock",
+      "SimpleRedisLock"
+    ],
+    "src/main/java/com/hmdp/utils/SystemConstants.java": [
+      "IMAGE_UPLOAD_DIR",
+      "USER_NICK_NAME_PREFIX",
+      "DEFAULT_PAGE_SIZE",
+      "MAX_PAGE_SIZE",
+      "SystemConstants"
+    ],
+    "src/main/java/com/hmdp/utils/UserHolder.java": [
+      "saveUser",
+      "getUser",
+      "removeUser",
+      "UserHolder"
+    ],
+    "src/main/resources/seckill.lua": [],
+    "src/main/resources/unLock.lua": [],
+    "src/test/java/com/hmdp/HmDianPingApplicationTests.java": [],
+    "src/test/java/com/hmdp/ShopCacheTest.java": [
+      "testCacheAllShops",
+      "ShopCacheTest"
+    ],
+    "src/test/java/com/hmdp/VoucherOrderControllerTest.java": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": ".mvn/wrapper/maven-wrapper.properties",
+          "language": "properties",
+          "sizeLines": 2,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".understand-anything/config.json",
+          "language": "json",
+          "sizeLines": 4,
+          "fileCategory": "config"
+        },
+        {
+          "path": "api-test.http",
+          "language": "http",
+          "sizeLines": 78,
+          "fileCategory": "code"
+        },
+        {
+          "path": "mvnw",
+          "language": "unknown",
+          "sizeLines": 13,
+          "fileCategory": "code"
+        },
+        {
+          "path": "pom.xml",
+          "language": "xml",
+          "sizeLines": 116,
+          "fileCategory": "config"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 266,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "src/main/java/com/hmdp/config/MvcConfig.java",
+          "language": "java",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/config/MybatisConfig.java",
+          "language": "java",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/config/QueueConfig.java",
+          "language": "java",
+          "sizeLines": 94,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/config/RedissonConfig.java",
+          "language": "java",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/config/WebExceptionAdvice.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/BlogCommentsController.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/BlogController.java",
+          "language": "java",
+          "sizeLines": 102,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/FollowController.java",
+          "language": "java",
+          "sizeLines": 53,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/ShopController.java",
+          "language": "java",
+          "sizeLines": 99,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/ShopTypeController.java",
+          "language": "java",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/UploadController.java",
+          "language": "java",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/UserController.java",
+          "language": "java",
+          "sizeLines": 120,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/VoucherController.java",
+          "language": "java",
+          "sizeLines": 57,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/controller/VoucherOrderController.java",
+          "language": "java",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/dto/LoginFormDTO.java",
+          "language": "java",
+          "sizeLines": 12,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/dto/Result.java",
+          "language": "java",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/dto/ScrollResult.java",
+          "language": "java",
+          "sizeLines": 12,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/dto/UserDTO.java",
+          "language": "java",
+          "sizeLines": 10,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".mvn/wrapper/maven-wrapper.properties": [],
+        ".understand-anything/.understandignore": [],
+        ".understand-anything/config.json": [],
+        "api-test.http": [],
+        "mvnw": [],
+        "pom.xml": [],
+        "README.md": [],
+        "src/main/java/com/hmdp/config/MvcConfig.java": [],
+        "src/main/java/com/hmdp/config/MybatisConfig.java": [],
+        "src/main/java/com/hmdp/config/QueueConfig.java": [],
+        "src/main/java/com/hmdp/config/RedissonConfig.java": [],
+        "src/main/java/com/hmdp/config/WebExceptionAdvice.java": [],
+        "src/main/java/com/hmdp/controller/BlogCommentsController.java": [],
+        "src/main/java/com/hmdp/controller/BlogController.java": [],
+        "src/main/java/com/hmdp/controller/FollowController.java": [],
+        "src/main/java/com/hmdp/controller/ShopController.java": [],
+        "src/main/java/com/hmdp/controller/ShopTypeController.java": [],
+        "src/main/java/com/hmdp/controller/UploadController.java": [],
+        "src/main/java/com/hmdp/controller/UserController.java": [],
+        "src/main/java/com/hmdp/controller/VoucherController.java": [],
+        "src/main/java/com/hmdp/controller/VoucherOrderController.java": [],
+        "src/main/java/com/hmdp/dto/LoginFormDTO.java": [],
+        "src/main/java/com/hmdp/dto/Result.java": [],
+        "src/main/java/com/hmdp/dto/ScrollResult.java": [],
+        "src/main/java/com/hmdp/dto/UserDTO.java": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "src/main/java/com/hmdp/entity/Blog.java",
+          "language": "java",
+          "sizeLines": 95,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/BlogComments.java",
+          "language": "java",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/Follow.java",
+          "language": "java",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/SeckillVoucher.java",
+          "language": "java",
+          "sizeLines": 61,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/Shop.java",
+          "language": "java",
+          "sizeLines": 109,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/ShopType.java",
+          "language": "java",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/User.java",
+          "language": "java",
+          "sizeLines": 66,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/UserInfo.java",
+          "language": "java",
+          "sizeLines": 87,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/Voucher.java",
+          "language": "java",
+          "sizeLines": 105,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/entity/VoucherOrder.java",
+          "language": "java",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/HmDianPingApplication.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/interceptor/LoginInterceptor.java",
+          "language": "java",
+          "sizeLines": 35,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java",
+          "language": "java",
+          "sizeLines": 59,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/listener/SeckillVoucherListener.java",
+          "language": "java",
+          "sizeLines": 67,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/BlogMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/FollowMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/ShopMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/ShopTypeMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/UserInfoMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/UserMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/VoucherMapper.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IBlogCommentsService.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/hmdp/entity/Blog.java": [],
+        "src/main/java/com/hmdp/entity/BlogComments.java": [],
+        "src/main/java/com/hmdp/entity/Follow.java": [],
+        "src/main/java/com/hmdp/entity/SeckillVoucher.java": [],
+        "src/main/java/com/hmdp/entity/Shop.java": [],
+        "src/main/java/com/hmdp/entity/ShopType.java": [],
+        "src/main/java/com/hmdp/entity/User.java": [],
+        "src/main/java/com/hmdp/entity/UserInfo.java": [],
+        "src/main/java/com/hmdp/entity/Voucher.java": [],
+        "src/main/java/com/hmdp/entity/VoucherOrder.java": [],
+        "src/main/java/com/hmdp/HmDianPingApplication.java": [],
+        "src/main/java/com/hmdp/interceptor/LoginInterceptor.java": [],
+        "src/main/java/com/hmdp/interceptor/RefreshTokenInterceptor.java": [],
+        "src/main/java/com/hmdp/listener/SeckillVoucherListener.java": [],
+        "src/main/java/com/hmdp/mapper/BlogCommentsMapper.java": [],
+        "src/main/java/com/hmdp/mapper/BlogMapper.java": [],
+        "src/main/java/com/hmdp/mapper/FollowMapper.java": [],
+        "src/main/java/com/hmdp/mapper/SeckillVoucherMapper.java": [],
+        "src/main/java/com/hmdp/mapper/ShopMapper.java": [],
+        "src/main/java/com/hmdp/mapper/ShopTypeMapper.java": [],
+        "src/main/java/com/hmdp/mapper/UserInfoMapper.java": [],
+        "src/main/java/com/hmdp/mapper/UserMapper.java": [],
+        "src/main/java/com/hmdp/mapper/VoucherMapper.java": [],
+        "src/main/java/com/hmdp/mapper/VoucherOrderMapper.java": [],
+        "src/main/java/com/hmdp/service/IBlogCommentsService.java": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "src/main/java/com/hmdp/service/IBlogService.java",
+          "language": "java",
+          "sizeLines": 28,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IFollowService.java",
+          "language": "java",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java",
+          "language": "java",
+          "sizeLines": 231,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java",
+          "language": "java",
+          "sizeLines": 100,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java",
+          "language": "java",
+          "sizeLines": 299,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java",
+          "language": "java",
+          "sizeLines": 70,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/UserServiceImpl.java",
+          "language": "java",
+          "sizeLines": 189,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java",
+          "language": "java",
+          "sizeLines": 320,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java",
+          "language": "java",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/ISeckillVoucherService.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IShopService.java",
+          "language": "java",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IShopTypeService.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IUserInfoService.java",
+          "language": "java",
+          "sizeLines": 16,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IUserService.java",
+          "language": "java",
+          "sizeLines": 27,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IVoucherOrderService.java",
+          "language": "java",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/service/IVoucherService.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/CacheClient.java",
+          "language": "java",
+          "sizeLines": 140,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/ILock.java",
+          "language": "java",
+          "sizeLines": 15,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/PasswordEncoder.java",
+          "language": "java",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/RedisConstants.java",
+          "language": "java",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/RedisData.java",
+          "language": "java",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/RedisIdWorker.java",
+          "language": "java",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/hmdp/service/IBlogService.java": [],
+        "src/main/java/com/hmdp/service/IFollowService.java": [],
+        "src/main/java/com/hmdp/service/impl/BlogCommentsServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/BlogServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/FollowServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/SeckillVoucherServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/ShopServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/ShopTypeServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/UserInfoServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/UserServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/VoucherOrderServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/impl/VoucherServiceImpl.java": [],
+        "src/main/java/com/hmdp/service/ISeckillVoucherService.java": [],
+        "src/main/java/com/hmdp/service/IShopService.java": [],
+        "src/main/java/com/hmdp/service/IShopTypeService.java": [],
+        "src/main/java/com/hmdp/service/IUserInfoService.java": [],
+        "src/main/java/com/hmdp/service/IUserService.java": [],
+        "src/main/java/com/hmdp/service/IVoucherOrderService.java": [],
+        "src/main/java/com/hmdp/service/IVoucherService.java": [],
+        "src/main/java/com/hmdp/utils/CacheClient.java": [],
+        "src/main/java/com/hmdp/utils/ILock.java": [],
+        "src/main/java/com/hmdp/utils/PasswordEncoder.java": [],
+        "src/main/java/com/hmdp/utils/RedisConstants.java": [],
+        "src/main/java/com/hmdp/utils/RedisData.java": [],
+        "src/main/java/com/hmdp/utils/RedisIdWorker.java": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": "src/main/java/com/hmdp/utils/RegexPatterns.java",
+          "language": "java",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/RegexUtils.java",
+          "language": "java",
+          "sizeLines": 42,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/SimpleRedisLock.java",
+          "language": "java",
+          "sizeLines": 66,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/SystemConstants.java",
+          "language": "java",
+          "sizeLines": 8,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/java/com/hmdp/utils/UserHolder.java",
+          "language": "java",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/resources/application.yaml",
+          "language": "yaml",
+          "sizeLines": 32,
+          "fileCategory": "config"
+        },
+        {
+          "path": "src/main/resources/db/hmdp.sql",
+          "language": "sql",
+          "sizeLines": 1284,
+          "fileCategory": "data"
+        },
+        {
+          "path": "src/main/resources/mapper/VoucherMapper.xml",
+          "language": "xml",
+          "sizeLines": 13,
+          "fileCategory": "config"
+        },
+        {
+          "path": "src/main/resources/seckill.lua",
+          "language": "lua",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/main/resources/unLock.lua",
+          "language": "lua",
+          "sizeLines": 5,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/test/java/com/hmdp/HmDianPingApplicationTests.java",
+          "language": "java",
+          "sizeLines": 93,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/test/java/com/hmdp/ShopCacheTest.java",
+          "language": "java",
+          "sizeLines": 43,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/test/java/com/hmdp/tokens.txt",
+          "language": "txt",
+          "sizeLines": 0,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "src/test/java/com/hmdp/VoucherOrderControllerTest.java",
+          "language": "java",
+          "sizeLines": 109,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "src/main/java/com/hmdp/utils/RegexPatterns.java": [],
+        "src/main/java/com/hmdp/utils/RegexUtils.java": [],
+        "src/main/java/com/hmdp/utils/SimpleRedisLock.java": [],
+        "src/main/java/com/hmdp/utils/SystemConstants.java": [],
+        "src/main/java/com/hmdp/utils/UserHolder.java": [],
+        "src/main/resources/application.yaml": [],
+        "src/main/resources/db/hmdp.sql": [],
+        "src/main/resources/mapper/VoucherMapper.xml": [],
+        "src/main/resources/seckill.lua": [],
+        "src/main/resources/unLock.lua": [],
+        "src/test/java/com/hmdp/HmDianPingApplicationTests.java": [],
+        "src/test/java/com/hmdp/ShopCacheTest.java": [],
+        "src/test/java/com/hmdp/tokens.txt": [],
+        "src/test/java/com/hmdp/VoucherOrderControllerTest.java": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

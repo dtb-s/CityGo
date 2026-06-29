@@ -1,0 +1,105 @@
+{
+  "projectRoot": "E:/00_STD/CS/CityGo",
+  "batchFiles": [
+    {
+      "path": "src/main/java/com/hmdp/utils/RegexPatterns.java",
+      "language": "java",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/RegexUtils.java",
+      "language": "java",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/SimpleRedisLock.java",
+      "language": "java",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/SystemConstants.java",
+      "language": "java",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/java/com/hmdp/utils/UserHolder.java",
+      "language": "java",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/resources/application.yaml",
+      "language": "yaml",
+      "sizeLines": 32,
+      "fileCategory": "config"
+    },
+    {
+      "path": "src/main/resources/db/hmdp.sql",
+      "language": "sql",
+      "sizeLines": 1284,
+      "fileCategory": "data"
+    },
+    {
+      "path": "src/main/resources/mapper/VoucherMapper.xml",
+      "language": "xml",
+      "sizeLines": 13,
+      "fileCategory": "config"
+    },
+    {
+      "path": "src/main/resources/seckill.lua",
+      "language": "lua",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/main/resources/unLock.lua",
+      "language": "lua",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/test/java/com/hmdp/HmDianPingApplicationTests.java",
+      "language": "java",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/test/java/com/hmdp/ShopCacheTest.java",
+      "language": "java",
+      "sizeLines": 43,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/test/java/com/hmdp/tokens.txt",
+      "language": "txt",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "src/test/java/com/hmdp/VoucherOrderControllerTest.java",
+      "language": "java",
+      "sizeLines": 109,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "src/main/java/com/hmdp/utils/RegexPatterns.java": [],
+    "src/main/java/com/hmdp/utils/RegexUtils.java": [],
+    "src/main/java/com/hmdp/utils/SimpleRedisLock.java": [],
+    "src/main/java/com/hmdp/utils/SystemConstants.java": [],
+    "src/main/java/com/hmdp/utils/UserHolder.java": [],
+    "src/main/resources/application.yaml": [],
+    "src/main/resources/db/hmdp.sql": [],
+    "src/main/resources/mapper/VoucherMapper.xml": [],
+    "src/main/resources/seckill.lua": [],
+    "src/main/resources/unLock.lua": [],
+    "src/test/java/com/hmdp/HmDianPingApplicationTests.java": [],
+    "src/test/java/com/hmdp/ShopCacheTest.java": [],
+    "src/test/java/com/hmdp/tokens.txt": [],
+    "src/test/java/com/hmdp/VoucherOrderControllerTest.java": []
+  }
+}
